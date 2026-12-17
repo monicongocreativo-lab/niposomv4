@@ -5403,8 +5403,9 @@ input:focus-visible {
 /* Continuous original navy gradient across desktop header and navigation. */
 @media (min-width: 1041px) {
   .header-v3 .site-header {
+    border-bottom: 2px solid #08111c;
     background:
-      linear-gradient(180deg, rgba(10, 30, 58, .96) 0, rgba(5, 16, 32, .98) 213px),
+      linear-gradient(180deg, rgb(11 37 74 / 96%) 0, rgb(1 10 24 / 98%) 213px),
       var(--navy-950);
   }
   .header-v3 .topbar {
