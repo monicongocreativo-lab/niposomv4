@@ -1,0 +1,40 @@
+/* Keep mosaic placement; consolidate identifiers only in list views. */
+.feed-identifiers{display:contents}
+.home-feed[data-view=list] .feed-identifiers{display:grid;grid-area:identifiers;gap:4px;min-width:0}
+.home-feed[data-view=list] .feed-ref,.home-feed[data-view=list] .feed-sku,.home-feed[data-view=list] .feed-model{grid-area:auto;font-size:11px;line-height:1.5;overflow-wrap:anywhere}
+.home-feed[data-view=list] .feed-model small{font-size:11px;line-height:1.5;margin-top:4px}
+.home-feed[data-view=list] .feed-ref>span,.home-feed[data-view=list] .feed-sku>span{display:inline}
+.home-feed[data-view=list] .feed-identifiers span{display:inline-block;min-width:42px;font-size:10px;color:#5c7085;font-weight:500}
+.home-feed[data-view=list] .feed-list-heading,.home-feed[data-view=list] .feed-product{grid-template-columns:64px 110px minmax(160px,1fr) minmax(180px,1.5fr) 85px 125px}
+.home-feed[data-view=list] .feed-product{grid-template-areas:'media brand identifiers desc price buy';padding-block:12px}
+.home-feed[data-view=list] .feed-list-heading,.home-feed[data-view=list] .home-feed-products{min-width:0}
+.home-feed[data-view=list] .home-feed-content{overflow-x:visible}
+.home-feed[data-view=list] .feed-description{font-size:12px}
+.header-v3 .products-list{min-width:0}
+.header-v3 .products-list-header,.header-v3 .product-row{grid-template-columns:54px 80px minmax(160px,1fr) minmax(180px,1.5fr) 90px 170px}
+.product-row-identifiers{margin:0;font-weight:400;font-size:11px;line-height:1.5;min-width:0}
+.product-row-identifiers>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:5px;margin:3px 0}
+.product-row-identifiers dt{font-size:10px;color:#5c7085}.product-row-identifiers dd{margin:0;overflow-wrap:anywhere}
+@media(max-width:1000px){
+ .home-feed[data-view=list] .feed-list-heading,.header-v3 .products-list-header{display:none}
+ .home-feed[data-view=list] .feed-product{grid-template-columns:84px minmax(0,1fr) 150px;grid-template-areas:'media brand price' 'media desc buy' 'media identifiers buy';gap:8px 14px;padding:16px}
+ .home-feed[data-view=list] .feed-media img{height:65px}.home-feed[data-view=list] .feed-media{padding-right:0}
+ .home-feed[data-view=list] .feed-stock{display:inline-block;margin:0 0 0 8px}
+ .header-v3 .product-row{display:grid;grid-template-columns:84px minmax(0,1fr) 170px;grid-template-areas:'media brand price' 'media desc buy' 'media identifiers buy';gap:8px 12px;padding:16px}
+ .product-row-image{grid-area:media}.product-row-brand{grid-area:brand}.product-row-identifiers{grid-area:identifiers}.product-row-title{grid-area:desc}.product-row-price{grid-area:price}.product-row>.product-purchase{grid-area:buy}
+}
+@media(max-width:600px){
+ .home-feed[data-view=list] .feed-product,.header-v3 .product-row{grid-template-columns:76px minmax(0,1fr);grid-template-areas:'media brand' 'media desc' 'media identifiers' 'price buy';gap:8px 12px;padding:14px 12px}
+ .home-feed[data-view=list] .feed-description,.header-v3 .product-row-title{font-size:12px;line-height:1.5}
+ .home-feed[data-view=list] .feed-brand{font-size:12px}.home-feed[data-view=list] .feed-stock{font-size:9px;margin:4px 0 0;display:table}
+ .home-feed[data-view=list] .feed-media{align-self:start}.home-feed[data-view=list] .feed-media img{height:68px}.home-feed[data-view=list] .feed-favorite{right:0}.home-feed[data-view=list] .feed-compare{font-size:10px;white-space:normal;min-height:30px}
+ .home-feed[data-view=list] .feed-price,.header-v3 .product-row-price{white-space:normal;text-align:left;align-self:center;font-size:12px}
+ .home-feed[data-view=list] .feed-price small{display:block;font-size:9px}
+ .home-feed[data-view=list] .feed-buy{grid-area:buy;justify-self:end}
+ .header-v3 .home-feed[data-view=list] .feed-buy .quantity-control{height:32px;width:88px;flex-basis:88px;grid-template-columns:28px minmax(0,1fr) 28px}
+ .header-v3 .home-feed[data-view=list] .feed-buy .quantity-control button{width:28px;font-size:14px}
+ .header-v3 .home-feed[data-view=list] .feed-buy .product-add{height:32px;min-height:32px;min-width:44px;flex-basis:auto}
+ .header-v3 .product-row>.product-purchase{padding:0;justify-self:end;gap:5px}
+ .header-v3 .product-row .quantity-control{flex-basis:88px;width:88px}
+ .product-row-image img{width:65px;height:65px}
+}

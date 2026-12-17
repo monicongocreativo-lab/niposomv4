@@ -1,0 +1,1359 @@
+<!doctype html>
+<html lang="pt-PT">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Niposom — Tecnologia para profissionais</title>
+    <link rel="stylesheet" href="./styles.css?v=20261124-catalog-1" />
+    <link rel="stylesheet" href="./product-page.css?v=20261201-type" />
+    <script>if (new URLSearchParams(location.search).has('product')) document.documentElement.classList.add('product-page-route');</script>
+  <link rel="stylesheet" href="./category-explorer.css?v=20261201-type">
+<link rel="stylesheet" href="./home-feeds.css?v=3">
+<link rel="stylesheet" href="./catalog-page.css?v=20261201-type">
+<link rel="stylesheet" href="./comparator.css?v=3">
+<link rel="stylesheet" href="./purchase-controls.css?v=1">
+<link rel="stylesheet" href="./brands-page.css?v=20261201-type">
+<link rel="stylesheet" href="./media-page.css?v=20261201-type">
+<link rel="stylesheet" href="./responsive-lists.css?v=1">
+<link rel="stylesheet" href="./feed-layout.css?v=6">
+<link rel="stylesheet" href="./typography.css?v=1">
+<link rel="stylesheet" href="./mobile-composition.css?v=compact1">
+<link rel="stylesheet" href="./navigation-refinement.css?v=1">
+<link rel="stylesheet" href="./header-navigation.css?v=3">
+<link rel="stylesheet" href="./catalog-filter-controls.css?v=3">
+<link rel="stylesheet" href="./catalog-composition.css?v=12">
+<link rel="stylesheet" href="./mobile-density.css?v=27">
+<link rel="stylesheet" href="./showroom.css?v=1">
+<link rel="stylesheet" href="./product-card.css?v=7">
+<link rel="stylesheet" href="./menus.css?v=47"><link rel="stylesheet" href="./arrivals.css?v=22"></head>
+  <body class="header-v3">
+    <header class="site-header" data-site-header>
+      <a class="skip-link" href="#main">Saltar para o conteúdo</a>
+
+      <div class="topbar">
+        <div class="shell topbar-inner">
+          <button class="mobile-toggle" type="button" aria-label="Abrir menu" aria-expanded="false" aria-controls="mobile-menu" data-mobile-toggle>
+            <span aria-hidden="true"></span>
+          </button>
+          <a class="brand" href="./index.html" aria-label="Niposom início">
+            <img src="./assets/niposom-mark.png" alt="Niposom" />
+          </a>
+
+          <div class="desktop-commerce">
+            <div class="commerce-center">
+              <form class="lookup-form" action="#produtos" role="search" aria-label="Pesquisa de produtos" data-lookup-form>
+              <button class="brand-select" type="button" aria-expanded="false" aria-controls="lookup-panel" data-lookup-toggle>
+                <span data-lookup-label>Todas</span>
+                <span class="chevron" aria-hidden="true"></span>
+              </button>
+              <div class="lookup-panel" id="lookup-panel" data-lookup-panel>
+                <div class="lookup-grid" role="menu" aria-label="Critério de pesquisa">
+                  <button type="button" role="menuitem" data-lookup-option data-label="EAN" data-placeholder="Pesquisar por EAN...">EAN</button>
+                  <button type="button" role="menuitem" data-lookup-option data-label="Marca" data-placeholder="Pesquisar por marca...">Marca</button>
+                  <button type="button" role="menuitem" data-lookup-option data-label="Descrição" data-placeholder="Descrição do produto...">Descrição do produto</button>
+                  <button type="button" role="menuitem" data-lookup-option data-label="Famílias" data-placeholder="Pesquisar por famílias...">Famílias</button>
+                  <button type="button" role="menuitem" data-lookup-option data-label="Tipo" data-placeholder="Pesquisar por tipo de produto...">Tipo de produto</button>
+                  <button type="button" role="menuitem" data-lookup-option data-label="Novidades" data-placeholder="Pesquisar novidades...">Novidades</button>
+                  <button type="button" role="menuitem" data-lookup-option data-label="Chegaram" data-placeholder="Pesquisar acabados de chegar...">Acabados de chegar</button>
+                  <button type="button" role="menuitem" data-lookup-option data-label="Todas" data-placeholder="Pesquisar todas as categorias...">Todas as categorias</button>
+                </div>
+              </div>
+              <label class="sr-only" for="product-description">Descrição do produto</label>
+              <input id="product-description" name="description" type="search" placeholder="Pesquisar todas as categorias..." autocomplete="off" />
+              <button class="search-button" type="submit" aria-label="Pesquisar">
+                <span class="search-icon" aria-hidden="true"></span>
+              </button>
+              <div class="search-preview-panel" data-search-preview hidden>
+                <div class="search-preview-items" data-search-preview-items></div>
+              </div>
+            </form>
+
+            <form class="quick-cart" action="#carrinho" aria-label="Adicionar produto ao carrinho" data-quick-cart>
+              <label class="sr-only" for="sku">EAN ou SKU</label>
+              <input id="sku" name="sku" type="text" placeholder="Adicionar EAN ou SKU ao Carrinho..." required />
+              <div class="quick-quantity">
+                <label for="qty">QTY</label>
+                <input id="qty" class="qty-input" name="qty" type="number" min="1" step="1" value="1" inputmode="numeric" aria-label="Quantidade" />
+              </div>
+              <button class="add-button" type="submit" data-label="ADD" aria-label="Adicionar ao carrinho"><span data-add-label>ADD</span></button>
+            </form>
+            </div>
+
+            <div class="commerce-actions">
+              <button class="commerce-link account-toggle" type="button" aria-label="Abrir acesso de conta" aria-expanded="false" aria-controls="account-panel" data-account-toggle>
+              <span class="account-icon" aria-hidden="true"></span><svg class="reference-action-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="16" cy="10" r="6"/><path d="M3 28v-2c0-8 26-8 26 0v2"/></svg>
+              <span>Conta</span>
+            </button>
+            <button class="commerce-link favorites-toggle" type="button" aria-label="Abrir favoritos" popovertarget="favorites-panel"><svg class="reference-action-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 28 4 16C-4 6 9-2 16 8 23-2 36 6 28 16Z"/></svg></button>
+            <button class="commerce-link cart-toggle" type="button" aria-label="Abrir carrinho" aria-expanded="false" aria-controls="cart-panel" data-cart-toggle>
+              <span class="cart-icon" aria-hidden="true"></span><svg class="reference-action-icon" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 3h4l5 19h16l4-15H7"/><circle cx="13" cy="28" r="2"/><circle cx="26" cy="28" r="2"/></svg>
+              <span>Carrinho</span>
+              <span class="cart-badge" data-cart-badge>0</span>
+              </button>
+            </div>
+          </div>
+
+
+        </div>
+
+        <div class="favorites-panel" id="favorites-panel" popover>
+          <div class="favorites-panel-heading"><h2>Favoritos</h2><button type="button" popovertarget="favorites-panel" popovertargetaction="hide" aria-label="Fechar favoritos">×</button></div>
+          <p>Ainda não tem produtos favoritos.</p>
+        </div>
+        <div class="shell cart-panel" id="cart-panel" data-cart-panel>
+          <div class="cart-panel-inner">
+            <div class="cart-panel-header">
+              <div>
+                <p>Carrinho de compras</p>
+                <h2>Produtos adicionados</h2>
+              </div>
+              <span data-cart-count-label>0 produtos</span>
+            </div>
+
+            <div class="cart-items" data-cart-items>
+              <p class="cart-empty" data-cart-empty>Pesquise um produto ou adicione um SKU para criar a lista do carrinho.</p>
+            </div>
+
+            <div class="cart-panel-footer">
+              <button class="checkout-button" type="button" data-checkout-button disabled>Ir ao checkout</button>
+            </div>
+          </div>
+        </div>
+
+        <div class="shell account-panel" id="account-panel" data-account-panel>
+          <form class="account-card" action="#conta" aria-label="Iniciar sessão na área de cliente" data-account-form>
+            <h2>Sign in</h2>
+
+            <label for="account-email">Email Address:</label>
+            <input id="account-email" name="email" type="email" autocomplete="email" />
+
+            <label for="account-password">Password:</label>
+            <input id="account-password" name="password" type="password" autocomplete="current-password" />
+
+            <button type="submit">Sign in</button>
+
+            <div class="account-actions">
+              <a href="#recuperar-password">Forgot your password?</a>
+              <a href="#criar-conta">Create Account</a>
+            </div>
+          </form>
+        </div>
+
+        <button class="mobile-menu-backdrop" type="button" aria-label="Fechar menu" data-mobile-menu-backdrop hidden></button>
+        <nav class="mobile-menu" id="mobile-menu" aria-label="Menu principal" data-mobile-menu>
+          <div class="mobile-menu-heading"><strong>Menu</strong><button type="button" aria-label="Fechar menu" data-mobile-menu-close>×</button></div>
+          <form class="mobile-stack" action="#produtos" role="search" aria-label="Pesquisa móvel" data-mobile-lookup-form data-lookup-mode="Todas">
+            <button class="brand-select" type="button" aria-expanded="false" aria-controls="mobile-lookup-panel" data-mobile-lookup-toggle>
+              <span data-mobile-lookup-label>Todas</span>
+              <span class="chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mobile-lookup-panel" id="mobile-lookup-panel" data-mobile-lookup-panel>
+              <div class="lookup-grid" role="menu" aria-label="Critério de pesquisa móvel">
+                <button type="button" role="menuitem" data-mobile-lookup-option data-label="EAN" data-placeholder="Pesquisar por EAN...">EAN</button>
+                  <button type="button" role="menuitem" data-mobile-lookup-option data-label="Marca" data-placeholder="Pesquisar por marca...">Marca</button>
+                <button type="button" role="menuitem" data-mobile-lookup-option data-label="Descrição" data-placeholder="Descrição do produto...">Descrição do produto</button>
+                <button type="button" role="menuitem" data-mobile-lookup-option data-label="Famílias" data-placeholder="Pesquisar por famílias...">Famílias</button>
+                <button type="button" role="menuitem" data-mobile-lookup-option data-label="Tipo" data-placeholder="Pesquisar por tipo de produto...">Tipo de produto</button>
+                <button type="button" role="menuitem" data-mobile-lookup-option data-label="Novidades" data-placeholder="Pesquisar novidades...">Novidades</button>
+                <button type="button" role="menuitem" data-mobile-lookup-option data-label="Chegaram" data-placeholder="Pesquisar acabados de chegar...">Acabados de chegar</button>
+                <button type="button" role="menuitem" data-mobile-lookup-option class="is-active" data-label="Todas" data-placeholder="Pesquisar todas as categorias...">Todas as categorias</button>
+              </div>
+            </div>
+            <input name="description" type="search" placeholder="Pesquisar todas as categorias..." autocomplete="off" />
+            <button class="search-button" type="submit" aria-label="Pesquisar">
+              <span class="search-icon" aria-hidden="true"></span>
+            </button>
+          </form>
+
+          <button class="mobile-quick-toggle" type="button" aria-expanded="false" aria-controls="mobile-quick-cart" data-mobile-quick-toggle>
+            Pedido rápido EAN/SKU
+            <span aria-hidden="true"></span>
+          </button>
+
+          <form class="mobile-quick-cart" id="mobile-quick-cart" action="#carrinho" aria-label="Adicionar produto ao carrinho" data-quick-cart data-mobile-quick-cart>
+            <input name="ean" type="text" inputmode="numeric" placeholder="EAN..." />
+            <input name="sku" type="text" placeholder="Adicionar SKU ao carrinho..." required />
+            <input class="qty-input" name="qty" type="number" min="1" inputmode="numeric" placeholder="QTY" />
+            <button class="add-button" type="submit" data-label="Adicionar">Adicionar</button>
+          </form>
+
+          <div class="mobile-commerce-links">
+            <button type="button" data-account-toggle aria-expanded="false" aria-controls="account-panel">
+              <span class="account-icon" aria-hidden="true"></span>
+              Conta
+            </button>
+            <button type="button" data-cart-toggle aria-expanded="false" aria-controls="cart-panel">
+              <span class="cart-icon" aria-hidden="true"></span>
+              Carrinho
+              <span class="cart-badge" data-cart-badge>0</span>
+            </button>
+          </div>
+
+          <details class="mobile-company-menu">
+            <summary id="mobile-company-title">A Niposom</summary>
+            <div class="mobile-company-links">
+            <a href="./index.html">Início</a>
+            <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=5&amp;Itemid=42">A Empresa</a>
+            <a href="https://www.niposom.pt/index.php?Itemid=91&amp;id=180&amp;option=com_content&amp;view=article">O que espera de nós</a>
+            <a href="https://www.niposom.pt/index.php?Itemid=43&amp;id=1&amp;option=com_content&amp;view=article">Onde Estamos</a>
+            <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=178&amp;Itemid=174">Catálogos</a>
+            <a href="https://form.jotform.com/241634845090053">Bolsa de Emprego</a>
+            <a href="https://www.niposom.pt/index.php?option=com_contact&amp;view=contact&amp;id=1:niposom&amp;catid=12:contacts&amp;Itemid=18">Contacte-nos</a>
+            <a href="https://www.livroreclamacoes.pt/inicio">Livro de Reclamações</a>
+            </div>
+          </details>
+          <div class="mobile-nav-links" data-mobile-category-menu>
+            <a href="#hardware">Hardware</a>
+            <a href="#pc">PC</a>
+            <a href="#servidores">Servidores</a>
+            <a href="#perifericos">Periféricos</a>
+            <a href="#redes">Redes</a>
+            <a href="#electronica">Electrónica</a>
+            <a href="#marcas">Marcas</a>
+            <a href="#configurador">Configurador</a>
+          </div>
+
+        </nav>
+      </div>
+
+
+
+      <nav class="category-nav corporate-nav" aria-label="Marcas e informação Niposom" data-corporate-nav>
+        <div class="shell category-inner">
+          <a href="http://www.niposom.com/4790/Talentos-Niposom/index.html">Bolsa de Emprego</a>
+          <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=178&amp;Itemid=232">Catálogos</a>
+          <div class="nav-item has-mega" data-mega-item>
+            <button type="button" aria-expanded="false" aria-controls="mega-marcas" data-mega-button>
+              Marcas
+              <span class="chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu" id="mega-marcas" data-mega-menu>
+              <div class="shell mega-grid mega-brand-grid" aria-label="Marcas parceiras">
+                <section>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8402&Itemid=64">ADATA</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8676&Itemid=64">AEROCOOL</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8025&Itemid=64">AMD</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8403&Itemid=64">AOC</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8051&Itemid=64">ASROCK</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8027&Itemid=64">ASUS</a>
+                </section>
+
+                <section>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8507&Itemid=64">ASUSTOR</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8044&Itemid=64">BLUERAY</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8525&Itemid=64">CHIEFTEC</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8432&Itemid=64">CRUCIAL</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8459&Itemid=64">ECS</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8290&Itemid=64">FSP</a>
+                </section>
+
+                <section>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8441&Itemid=64">G.SKILL</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8015&Itemid=64">GIGABYTE</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8064&Itemid=64">HANNSPREE</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8095&Itemid=64">HP</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8679&Itemid=64">INNO3D</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8012&Itemid=64">INTEL</a>
+                </section>
+
+                <section>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8684&Itemid=64">KFA2</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8056&Itemid=64">KINGSTON</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8681&Itemid=64">LEXAR</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8666&Itemid=64">MARS GAMING</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8097&Itemid=64">MICROSOFT</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8487&Itemid=64">MINIX</a>
+                </section>
+
+                <section>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8106&Itemid=64">MKPLUS</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8322&Itemid=64">MSI</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8019&Itemid=64">NTECH</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8492&Itemid=64">NZXT</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8923&Itemid=64">PNY</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8424&Itemid=64">SHUTTLE</a>
+                </section>
+
+                <section>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8050&Itemid=64">TOSHIBA</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8111&Itemid=64">TP-LINK</a>
+                </section>
+              </div>
+            </div>
+          </div>
+          <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.frontpage&amp;Itemid=234">Destaques</a>
+          <a href="./index.html?page=builder">PC Gaming Builder</a>
+        </div>
+      </nav>
+
+      <nav class="category-nav" aria-label="Categorias principais" data-category-nav>
+        <div class="shell category-inner">
+          <div class="nav-item has-mega" data-mega-item>
+            <button type="button" aria-expanded="false" aria-controls="mega-hardware" data-mega-button>
+              Hardware
+              <span class="chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu" id="mega-hardware" data-mega-menu>
+              <div class="shell mega-grid" aria-label="Famílias de hardware">
+                <section>
+                  <h2>Caixas pc</h2>
+                  <a href="#file-server">File server</a>
+                  <a href="#midi-tower">Midi tower</a>
+                  <a href="#mini-itx">Mini itx</a>
+                  <a href="#mini-tower-micro-atx">Mini tower - micro atx</a>
+                  <a href="#rack-industriais">Rack-industriais</a>
+                  <a href="#x-acessorios-diversos-caixas">X acessorios diversos</a>
+                </section>
+
+                <section>
+                  <h2>Coolers &amp; Ventiladores</h2>
+                  <a href="#air-cooling-cpu">Air cooling cpu</a>
+                  <a href="#coolers-portateis">Coolers portateis</a>
+                  <a href="#massa-termica">Massa termica</a>
+                  <a href="#socket-am4-amd">Socket am4-amd</a>
+                  <a href="#ventiladores">Ventiladores 80 120 140</a>
+                  <a href="#water-cooling">Water cooling</a>
+                </section>
+
+                <section>
+                  <h2>Controladores</h2>
+                  <a href="#diversos-acessorios-controladores">Diversos e acessorios</a>
+                  <a href="#pci-pcie-nvme-sata-ide">Pci, pcie, nvme, sata, ide</a>
+                  <a href="#serie-paralelo">Serie - paralelo</a>
+                  <a href="#usb-fw">Usb e fw</a>
+                </section>
+
+                <section>
+                  <h2>Discos rígidos &amp; SSD</h2>
+                  <a href="#diversos-discos">Diversos</a>
+                  <a href="#externos-data-storage">Externos - data storage</a>
+                  <a href="#internos-desktop">Internos 3.5p desktop</a>
+                  <a href="#ssd">Ssd</a>
+                </section>
+
+                <section>
+                  <h2>Fontes de alimentação</h2>
+                  <a href="#fontes-atx">Fontes atx</a>
+                  <a href="#fontes-atx-modulares">Fontes atx modulares</a>
+                  <a href="#fontes-flex-sfx-tfx">Fontes flex-sfx-tfx</a>
+                  <a href="#xz-acessorios-diversos">Xz acessorios diversos</a>
+                </section>
+
+                <section>
+                  <h2>Memorias</h2>
+                  <a href="#memorias-desktop">Memorias desktop</a>
+                  <a href="#memorias-notebooks">Memorias notebooks</a>
+                </section>
+
+                <section>
+                  <h2>Memórias pc-notebook</h2>
+                  <a href="#memorias-pc-notebook">Memórias pc-notebook</a>
+                  <a href="#memorias-desktop-ddr3">Memórias desktop ddr3</a>
+                  <a href="#memorias-desktop-ddr5">Memórias desktop ddr5</a>
+                  <a href="#memorias-notebooks-ddr1">Memórias notebooks ddr1</a>
+                  <a href="#memorias-notebooks-ddr2">Memórias notebooks ddr2</a>
+                  <a href="#memorias-notebooks-ddr3">Memórias notebooks ddr3</a>
+                </section>
+
+                <section>
+                  <h2>Monitores e televisores</h2>
+                  <a href="#gaming-monitores">Gaming</a>
+                  <a href="#office-monitores">Office</a>
+                  <a href="#produtos-diversos-acessorios">Produtos diversos acessorios</a>
+                  <a href="#touch">Touch</a>
+                </section>
+
+                <section>
+                  <h2>Motherboards</h2>
+                  <a href="#ab-lga1700">Ab-lga1700 14_13_12 geracao</a>
+                  <a href="#ac-lga1851">Ac-lga1851 15 geracao</a>
+                  <a href="#c-lga1151">C-lga1151 9_8 geracao</a>
+                  <a href="#d-lga1151">D-lga1151 7_6 geracao</a>
+                  <a href="#e-lga1150">E-lga1150</a>
+                  <a href="#i-servidor">I-servidor</a>
+                  <a href="#j-am4">J-am4</a>
+                  <a href="#l-am5">L-am5</a>
+                </section>
+
+                <section>
+                  <h2>Placas gráficas</h2>
+                  <a href="#diversos-placas">Diversos</a>
+                  <a href="#pci-express">Pci express</a>
+                </section>
+
+                <section>
+                  <h2>Processadores</h2>
+                  <a href="#amd">Amd</a>
+                  <a href="#intel">Intel</a>
+                </section>
+
+                <section>
+                  <h2>Soluções de armazenamento</h2>
+                  <a href="#caixas-25-10gb">Caixas discos 2.5 usb 3.1 10gb</a>
+                  <a href="#caixas-25-5gb">Caixas discos 2.5 usb 3.1 5gb</a>
+                  <a href="#caixas-35-raid">Caixas discos 3.5 sistema raid</a>
+                  <a href="#caixas-35-10gb">Caixas discos 3.5 usb 3.1 10gb</a>
+                  <a href="#caixas-35-5gb">Caixas discos 3.5 usb 3.1 5gb</a>
+                  <a href="#caixas-m2-msata">Caixas discos m.2, msata</a>
+                  <a href="#conversor-cdrom">Conversor cdrom para hdd</a>
+                  <a href="#docking-usb-30">Docking stations usb 3.0</a>
+                  <a href="#docking-usb-31">Docking stations usb 3.1</a>
+                  <a href="#gavetas-caixas-externas">Gavetas - caixas externas</a>
+                </section>
+              </div>
+            </div>
+          </div>
+          <div class="nav-item has-mega" data-mega-item>
+            <button type="button" aria-expanded="false" aria-controls="mega-pc" data-mega-button>
+              PC
+              <span class="chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu" id="mega-pc" data-mega-menu>
+              <div class="shell mega-grid" aria-label="Famílias de PC">
+                <section>
+                  <h2>Computadores &amp; mini pcs</h2>
+                  <a href="#acessorios-diversos-pc">Acessorios - diversos</a>
+                  <a href="#all-in-one">All in one</a>
+                  <a href="#barebones">Barebones</a>
+                  <a href="#build-to-order">Build to order</a>
+                  <a href="#mini-pcs">Mini pcs</a>
+                </section>
+
+                <section>
+                  <h2>Computadores portateis</h2>
+                  <a href="#notebooks">Notebooks</a>
+                  <a href="#pda-gps">Pda e gps</a>
+                  <a href="#spares-acessorios">Spares &amp; acessorios</a>
+                </section>
+
+                <section>
+                  <h2>Multimédia</h2>
+                  <a href="#auscultadores">Auscultadores</a>
+                  <a href="#camaras-web">Camaras web</a>
+                  <a href="#colunas-de-som">Colunas de som</a>
+                  <a href="#gaming-cadeiras">Gaming cadeiras</a>
+                  <a href="#placas-de-som">Placas de som</a>
+                  <a href="#placas-de-tv">Placas de tv</a>
+                  <a href="#spares-acessorios-multimedia">Spares &amp; acessorios</a>
+                </section>
+
+                <section>
+                  <h2>Software</h2>
+                  <a href="#microsoft-office">Microsoft office</a>
+                  <a href="#sistemas-operativos">Sistemas operativos</a>
+                </section>
+
+                <section>
+                  <h2>Tablets &amp; mini pcs</h2>
+                  <a href="#mini-pcs-android">Mini pcs android</a>
+                  <a href="#mini-pcs-windows">Mini pcs windows</a>
+                  <a href="#tablets-android">Tablets android</a>
+                  <a href="#x-acessorios-diversos">X acessorios diversos</a>
+                </section>
+              </div>
+            </div>
+          </div>
+          <div class="nav-item has-mega" data-mega-item>
+            <button type="button" aria-expanded="false" aria-controls="mega-servidores" data-mega-button>
+              Servidores
+              <span class="chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu" id="mega-servidores" data-mega-menu>
+              <div class="shell mega-grid" aria-label="Famílias de servidores">
+                <section>
+                  <h2>Servidores</h2>
+                  <a href="#chassis-servidores">Chassis servidores</a>
+                  <a href="#servidores-asus-barebones">Servidores asus - barebones</a>
+                </section>
+              </div>
+            </div>
+          </div>
+          <div class="nav-item has-mega" data-mega-item>
+            <button type="button" aria-expanded="false" aria-controls="mega-perifericos" data-mega-button>
+              Periféricos
+              <span class="chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu" id="mega-perifericos" data-mega-menu>
+              <div class="shell mega-grid" aria-label="Famílias de periféricos">
+                <section>
+                  <h2>Monitores e televisores</h2>
+                  <a href="#perifericos-gaming-monitores">Gaming</a>
+                  <a href="#perifericos-office-monitores">Office</a>
+                  <a href="#perifericos-produtos-diversos-acessorios">Produtos diversos acessorios</a>
+                  <a href="#perifericos-touch">Touch</a>
+                </section>
+
+                <section>
+                  <h2>Mouse</h2>
+                  <a href="#perifericos-mouse-opticos-laser-usb">Opticos &amp; laser - ligacao usb</a>
+                  <a href="#perifericos-tapetes">Tapetes</a>
+                  <a href="#perifericos-mouse-wireless">Wireless</a>
+                </section>
+
+                <section>
+                  <h2>Multimédia</h2>
+                  <a href="#perifericos-auscultadores">Auscultadores</a>
+                  <a href="#perifericos-camaras-web">Camaras web</a>
+                  <a href="#perifericos-colunas-de-som">Colunas de som</a>
+                  <a href="#perifericos-gaming-cadeiras">Gaming cadeiras</a>
+                  <a href="#perifericos-placas-de-som">Placas de som</a>
+                  <a href="#perifericos-placas-de-tv">Placas de tv</a>
+                  <a href="#perifericos-spares-acessorios">Spares &amp; acessorios</a>
+                </section>
+
+                <section>
+                  <h2>Teclados</h2>
+                  <a href="#perifericos-teclados-gamer">Gamer</a>
+                  <a href="#perifericos-teclados-industriais">Industriais</a>
+                  <a href="#perifericos-teclados-standard">Standard</a>
+                  <a href="#perifericos-teclados-wireless">Wireless</a>
+                </section>
+
+                <section>
+                  <h2><a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=131&Itemid=64">Terminais de ponto de venda</a></h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=132&Itemid=64">Elotouch</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=133&Itemid=64">Gavetas de dinheiro</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=134&Itemid=64">Impressoras de taloes</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=562&Itemid=64">Monitores touch screen</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=136&Itemid=64">Pos assemblados</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=135&Itemid=64">Scanners de codigo de barras</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=137&Itemid=64">Visores de cliente</a>
+                </section>
+
+                <section>
+                  <h2>Alimentadores &amp; powerbanks</h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=967&Itemid=64">Alimentadores notebooks</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=4655&Itemid=64">Alimentadores usb pd qc</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=955&Itemid=64">Diversos</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=4653&Itemid=64">Power banks</a>
+                </section>
+
+                <section>
+                  <h2>Drives opticas</h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=152&Itemid=64">Gravadores de dvd</a>
+                </section>
+
+                <section>
+                  <h2>Modding</h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=3913&Itemid=64">Controladores rgb-fan</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=3919&Itemid=64">Led strips</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=3915&Itemid=64">Rgb fans</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=4614&Itemid=64">X acessorios diversos</a>
+                </section>
+
+                <section>
+                  <h2>Scanners e impressoras</h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=161&Itemid=64">Scanners</a>
+                </section>
+
+                <section>
+                  <h2>Unidade de alim. ininterrupta</h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=4692&Itemid=64">Ev-mobilidade eletrica</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=171&Itemid=64">Standard</a>
+                </section>
+
+                <section>
+                  <h2>Usb hubs &amp; leitores de cartoes</h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=963&Itemid=64">Fdd &amp; leitores cartoes</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=965&Itemid=64">Hubs usb</a>
+                </section>
+
+                <section>
+                  <h2>Usb pen &amp; flash memory</h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=651&Itemid=64">Flash memory - secure digital</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=647&Itemid=64">Usb pen drive</a>
+                </section>
+              </div>
+            </div>
+          </div>
+          <div class="nav-item has-mega" data-mega-item>
+            <button type="button" aria-expanded="false" aria-controls="mega-redes" data-mega-button>
+              Redes
+              <span class="chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu" id="mega-redes" data-mega-menu>
+              <div class="shell mega-grid" aria-label="Famílias de redes">
+                <section class="stacked-families">
+                  <h2><a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=951&Itemid=64">Domotica, office &amp; casa</a></h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=952&Itemid=64">Domotica</a>
+                  <h2><a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=174&Itemid=64">Power line</a></h2>
+                  <h2><a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=173&Itemid=64">Produtos diversos</a></h2>
+                </section>
+
+                <section>
+                  <h2><a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=191&Itemid=64">Redes sem fios</a></h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=201&Itemid=64">Adaptadores usb</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=192&Itemid=64">Antenas - boosters</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=4650&Itemid=64">Media players</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=194&Itemid=64">Placas de rede</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=195&Itemid=64">Placas pcmcia</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=197&Itemid=64">Routers</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=193&Itemid=64">Tecnologia bluetooth</a>
+                </section>
+
+                <section>
+                  <h2><a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=175&Itemid=64">Redes standard com fios</a></h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=176&Itemid=64">Câmaras ip</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=178&Itemid=64">Hubs - switches</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=179&Itemid=64">Hubs usb - firewire</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=180&Itemid=64">Modems</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=183&Itemid=64">Placas de rede</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=184&Itemid=64">Power over ethernet</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=186&Itemid=64">Routers</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&category_id=189&Itemid=64">Telefones &amp; centrais</a>
+                </section>
+              </div>
+            </div>
+          </div>
+          <div class="nav-item has-mega" data-mega-item>
+            <button type="button" aria-expanded="false" aria-controls="mega-electronica" data-mega-button>
+              Electrónica
+              <span class="chevron" aria-hidden="true"></span>
+            </button>
+            <div class="mega-menu" id="mega-electronica" data-mega-menu>
+              <div class="shell mega-grid" aria-label="Famílias de electrónica">
+                <section>
+                  <h2>Acessorios de telefones</h2>
+                  <a href="#electronica-adaptadores">Adaptadores</a>
+                  <a href="#electronica-baterias-telefones">Baterias</a>
+                  <a href="#electronica-campainhas">Campainhas</a>
+                </section>
+
+                <section>
+                  <h2>Antenas rádio-tv</h2>
+                  <a href="#electronica-antenas-radio-tv-internas">Antenas rádio-tv internas</a>
+                </section>
+
+                <section>
+                  <h2>Baterias</h2>
+                  <a href="#electronica-baterias-alcalinas">Baterias alcalinas</a>
+                  <a href="#electronica-baterias-chumbo">Baterias de chumbo</a>
+                  <a href="#electronica-baterias-litio">Baterias de lítio</a>
+                  <a href="#electronica-baterias-niquel">Baterias de niquel</a>
+                  <a href="#electronica-baterias-portateis">Baterias para portateis</a>
+                </section>
+
+                <section>
+                  <h2>Baterias + carregadores</h2>
+                  <a href="#electronica-carregadores-baterias">Carregadores</a>
+                </section>
+
+                <section>
+                  <h2>Cabecas</h2>
+                  <a href="#electronica-cabecas-video">Cabecas de video</a>
+                </section>
+
+                <section>
+                  <h2>Cabos &amp; conversores</h2>
+                  <a href="#electronica-cabos-alimentacao">Cabos alimentacao</a>
+                  <a href="#electronica-cabos-audio">Cabos audio</a>
+                  <a href="#electronica-cabos-dados">Cabos dados</a>
+                  <a href="#electronica-cabos-radio-frequencia">Cabos radio frequencia</a>
+                  <a href="#electronica-cabos-rede">Cabos rede</a>
+                  <a href="#electronica-cabos-telefone">Cabos telefone</a>
+                  <a href="#electronica-cabos-video">Cabos video</a>
+                  <a href="#electronica-conversores-audio">Conversores audio</a>
+                  <a href="#electronica-conversores-dados">Conversores dados</a>
+                  <a href="#electronica-conversores-video">Conversores video</a>
+                  <a href="#electronica-extensores-audio-video">Extensores audio &amp; video</a>
+                  <a href="#electronica-kvm-splitter-switch">Kvm-splitter-switch</a>
+                </section>
+
+                <section>
+                  <h2>Carregadores</h2>
+                  <a href="#electronica-carregadores-impressoras">Impressoras</a>
+                  <a href="#electronica-carregadores-portateis">Portateis</a>
+                  <a href="#electronica-carregadores-telemoveis">Telemoveis</a>
+                  <a href="#electronica-carregadores-universais">Universais</a>
+                  <a href="#electronica-carregadores-usb">Usb</a>
+                </section>
+
+                <section>
+                  <h2>Componentes electronicos</h2>
+                  <a href="#electronica-buzzers-speakers">Buzzer's &amp; speakers</a>
+                  <a href="#electronica-caixas-electronica">Caixas para electronica</a>
+                  <a href="#electronica-circuitos-integrados">Circuitos integrados</a>
+                  <a href="#electronica-condensadores">Condensadores</a>
+                  <a href="#electronica-cristais">Cristais</a>
+                  <a href="#electronica-diodos">Diodos</a>
+                  <a href="#electronica-diodos-tranzorbs">Diodos - tranzorbs</a>
+                  <a href="#electronica-displays">Display's</a>
+                  <a href="#electronica-fichas">Fichas</a>
+                  <a href="#electronica-filtros">Filtros</a>
+                  <a href="#electronica-fusiveis">Fusiveis</a>
+                  <a href="#electronica-impressoras-mecanismos">Impressoras &amp; mecanismos</a>
+                  <a href="#electronica-indicadores-medida">Indicadores de medida</a>
+                  <a href="#electronica-interruptores">Interruptores</a>
+                  <a href="#electronica-leitores-cartoes-magneticos">Leitores de cartoes magneticos</a>
+                  <a href="#electronica-optica-optocouplers">Optica - optocouplers</a>
+                  <a href="#electronica-pcbs">Pcb's</a>
+                  <a href="#electronica-potenciometros">Potenciometros</a>
+                  <a href="#electronica-reles">Relés</a>
+                  <a href="#electronica-resistencias">Resistencias</a>
+                  <a href="#electronica-sensores">Sensores</a>
+                  <a href="#electronica-suportes">Suportes</a>
+                  <a href="#electronica-transformadores">Transformadores</a>
+                  <a href="#electronica-transistores">Transistores</a>
+                  <a href="#electronica-valvulas">Valvulas</a>
+                  <a href="#electronica-varistor">Varistor</a>
+                </section>
+
+                <section>
+                  <h2>Desporto &amp; lazer</h2>
+                  <a href="#electronica-acessorios-diversos-lazer">Acessorios diversos</a>
+                  <a href="#electronica-desporto">Desporto</a>
+                  <a href="#electronica-consumo">Electronica de consumo</a>
+                </section>
+
+                <section>
+                  <h2>Ferramentas</h2>
+                  <a href="#electronica-alicates">Alicates</a>
+                  <a href="#electronica-berbequins">Berbequins</a>
+                  <a href="#electronica-chaves">Chaves</a>
+                  <a href="#electronica-optica">Optica</a>
+                  <a href="#electronica-pincas">Pinças</a>
+                  <a href="#electronica-pistolas-cola">Pistolas de cola</a>
+                  <a href="#electronica-produtos-diversos-ferramentas">Produtos diversos</a>
+                  <a href="#electronica-x-actos">X-actos</a>
+                </section>
+
+                <section>
+                  <h2>Kit's e produtos didácticos</h2>
+                  <a href="#electronica-breadboards">Breadboards</a>
+                  <a href="#electronica-kits-didacticos">Kit´s didácticos</a>
+                </section>
+
+                <section>
+                  <h2>Luz &amp; som</h2>
+                  <a href="#electronica-audio">Audio</a>
+                  <a href="#electronica-disco-light">Disco light</a>
+                  <a href="#electronica-lampadas-diversos">Lampadas diversos</a>
+                </section>
+
+                <section>
+                  <h2>Produtos de utilização geral</h2>
+                  <a href="#electronica-alimentadores">Alimentadores</a>
+                  <a href="#electronica-iluminacao">Iluminação</a>
+                  <a href="#electronica-produtos-diversos-geral">Produtos diversos</a>
+                  <a href="#electronica-telecomandos">Telecomandos</a>
+                  <a href="#electronica-transformadores-geral">Transformadores</a>
+                </section>
+
+                <section>
+                  <h2>Produtos para segurança</h2>
+                  <a href="#electronica-acessorios-diversos-seguranca">Acessorios diversos</a>
+                  <a href="#electronica-auto">Auto</a>
+                  <a href="#electronica-movimento">Movimento</a>
+                  <a href="#electronica-sirenes">Sirenes</a>
+                </section>
+
+                <section>
+                  <h2>Protecção anti-estáctica</h2>
+                </section>
+
+                <section>
+                  <h2>Spray</h2>
+                  <a href="#electronica-sprays">Spray's</a>
+                </section>
+
+                <section>
+                  <h2>Televisao digital terrestre</h2>
+                </section>
+
+                <section>
+                  <h2>Ventiladores (fan's)</h2>
+                  <a href="#electronica-corrente-alterna">Corrente alterna</a>
+                  <a href="#electronica-corrente-continua">Corrente continua</a>
+                  <a href="#electronica-diversos-ventiladores">Diversos</a>
+                </section>
+              </div>
+            </div>
+          </div>
+          <div class="nav-item has-mega" data-mega-item>
+            <button type="button" aria-expanded="false" aria-controls="mega-teste" data-mega-button>Equip. de teste</button>
+            <div class="mega-menu" id="mega-teste" data-mega-menu>
+              <div class="shell mega-grid" aria-label="Famílias de Equip. de teste">
+                <section>
+                  <h2><a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=203&amp;Itemid=64">Equip. de teste e medida</a></h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=204&amp;Itemid=64">Equipamentos para educação</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=205&amp;Itemid=64">Fontes de alimentação</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=206&amp;Itemid=64">Geradores</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=211&amp;Itemid=64">Medidores de campo</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=217&amp;Itemid=64">Medidores de terra</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=214&amp;Itemid=64">Medidores diversos</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=218&amp;Itemid=64">Multimetros</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=223&amp;Itemid=64">Osciloscopios</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=231&amp;Itemid=64">Pinças amperimetricas</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=227&amp;Itemid=64">Programadores-apagadores</a>
+                </section>
+              </div>
+            </div>
+          </div>
+          <div class="nav-item has-mega" data-mega-item>
+            <button type="button" aria-expanded="false" aria-controls="mega-soldadura" data-mega-button>Equip. de soldadura</button>
+            <div class="mega-menu" id="mega-soldadura" data-mega-menu>
+              <div class="shell mega-grid" aria-label="Famílias de Equip. de soldadura">
+                <section>
+                  <h2><a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=233&amp;Itemid=64">Dessoldadores</a></h2>
+                </section>
+                <section>
+                  <h2><a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=235&amp;Itemid=64">Estacoes de soldar e dessoldar</a></h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=237&amp;Itemid=64">Estações de soldar e dessoldar</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=4643&amp;Itemid=64">Spares - diversos</a>
+                </section>
+                <section>
+                  <h2><a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=238&amp;Itemid=64">Ferros de soldar</a></h2>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=521&amp;Itemid=64">Aquecimento por gás</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=241&amp;Itemid=64">Resistencia convencional</a>
+                  <a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=4642&amp;Itemid=64">Spares - diversos</a>
+                </section>
+                <section>
+                  <h2><a href="https://www.niposom.pt/index.php?option=com_virtuemart&amp;page=shop.browse&amp;category_id=516&amp;Itemid=64">Solda</a></h2>
+                </section>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </header>
+
+    <main id="main">
+      <section class="hero" aria-label="Destaques Niposom" data-hero-carousel>
+        <div class="hero-slides">
+          <article class="hero-slide is-active" data-hero-slide aria-hidden="false">
+            <img class="hero-image" src="./assets/hero-tech-chip.webp" alt="" aria-hidden="true" />
+            <div class="hero-shade" aria-hidden="true"></div>
+            <div class="shell hero-content">
+              <p>Distribuição tecnológica profissional</p>
+              <h1 id="hero-title">Tecnologia para Profissionais</h1>
+              <span>Desempenho e fiabilidade em cada componente.</span>
+              <a class="hero-button" href="#produtos">Ver Produtos</a>
+            </div>
+          </article>
+
+          <article class="hero-slide" data-hero-slide aria-hidden="true">
+            <img class="hero-image" src="./assets/hero-data-center.webp" alt="" aria-hidden="true" />
+            <div class="hero-shade" aria-hidden="true"></div>
+            <div class="shell hero-content">
+              <p>Soluções para o canal profissional</p>
+              <h2>Infraestrutura preparada para o teu negócio</h2>
+              <span>Servidores, redes e armazenamento com suporte para distribuidores e integradores.</span>
+              <a class="hero-button" href="#pc">Ver Soluções</a>
+            </div>
+          </article>
+
+          <article class="hero-slide" data-hero-slide aria-hidden="true">
+            <img class="hero-image" src="./assets/hero-components.webp" alt="" aria-hidden="true" />
+            <div class="hero-shade" aria-hidden="true"></div>
+            <div class="shell hero-content">
+              <p>Hardware e performance</p>
+              <h2>Hardware para builds profissionais</h2>
+              <span>Hardware selecionado para gaming, workstations e manutenção técnica.</span>
+              <a class="hero-button" href="#hardware">Ver Hardware</a>
+            </div>
+          </article>
+        </div>
+
+        <button class="hero-arrow hero-arrow-prev" type="button" aria-label="Destaque anterior" data-hero-prev></button>
+        <button class="hero-arrow hero-arrow-next" type="button" aria-label="Próximo destaque" data-hero-next></button>
+
+        <div class="hero-dots" role="tablist" aria-label="Selecionar destaque">
+          <button class="is-active" type="button" aria-label="Mostrar destaque Tecnologia para Profissionais" aria-current="true" data-hero-dot></button>
+          <button type="button" aria-label="Mostrar destaque Infraestrutura" aria-current="false" data-hero-dot></button>
+          <button type="button" aria-label="Mostrar destaque Hardware" aria-current="false" data-hero-dot></button>
+        </div>
+      </section>
+      <section class="business-areas-section" aria-labelledby="business-areas-title">
+        <div class="shell">
+          <h2 class="sr-only" id="business-areas-title">Áreas de negócio</h2>
+          <div class="business-areas-grid" aria-label="Áreas de negócio Niposom">
+            <a class="business-card" href="#area-gaming">
+              <svg class="business-icon" viewBox="0 0 72 56" aria-hidden="true">
+                <rect x="9" y="10" width="36" height="25" rx="3"></rect>
+                <path d="M19 43h16M27 35v8"></path>
+                <path d="M47 28h10a7 7 0 0 1 7 7v4a5 5 0 0 1-5 5h-2l-3-4h-8l-3 4h-2a5 5 0 0 1-5-5v-4a7 7 0 0 1 7-7h8Z"></path>
+                <path class="accent" d="M50 36h8M54 32v8"></path>
+                <circle class="accent" cx="61" cy="35" r="2"></circle>
+              </svg>
+              <span>Tecnologia gaming</span>
+            </a>
+            <a class="business-card" href="#area-pc-office">
+              <svg class="business-icon" viewBox="0 0 72 56" aria-hidden="true">
+                <rect x="8" y="10" width="36" height="25" rx="3"></rect>
+                <path d="M18 43h16M26 35v8"></path>
+                <rect x="50" y="12" width="10" height="30" rx="2"></rect>
+                <path d="M53 18h4M53 24h4M53 36h4"></path>
+                <rect class="accent-fill" x="38" y="30" width="6" height="5"></rect>
+              </svg>
+              <span>PC Office</span>
+            </a>
+            <a class="business-card" href="#area-workstation">
+              <svg class="business-icon" viewBox="0 0 72 56" aria-hidden="true">
+                <rect x="10" y="8" width="18" height="40" rx="2"></rect>
+                <path d="M16 17h6M16 25h6M16 39h6"></path>
+                <rect x="38" y="13" width="22" height="22" rx="2"></rect>
+                <path d="M49 6v7M49 35v8M31 24h7M60 24h7M35 13l5 5M58 33l5 5"></path>
+                <rect class="accent-fill" x="45" y="20" width="8" height="8"></rect>
+              </svg>
+              <span>Workstation</span>
+            </a>
+            <a class="business-card" href="#area-ai-solutions">
+              <svg class="business-icon" viewBox="0 0 72 56" aria-hidden="true">
+                <path d="M28 45c-9 0-16-7-16-16 0-7 5-13 11-15 2-5 7-8 13-8 8 0 14 6 15 13 6 2 10 7 10 13 0 7-6 13-13 13H28Z"></path>
+                <path d="M29 20v18M43 18v20M29 28h14"></path>
+                <circle class="accent" cx="29" cy="20" r="2"></circle>
+                <circle class="accent" cx="43" cy="18" r="2"></circle>
+                <circle class="accent" cx="29" cy="38" r="2"></circle>
+                <circle class="accent" cx="43" cy="38" r="2"></circle>
+              </svg>
+              <span>AI Solutions</span>
+            </a>
+            <a class="business-card" href="#area-nuc-mini-pc">
+              <svg class="business-icon" viewBox="0 0 72 56" aria-hidden="true">
+                <rect x="14" y="13" width="44" height="30" rx="5"></rect>
+                <path d="M23 22h26M23 31h16M50 31h2"></path>
+                <circle class="accent" cx="24" cy="36" r="2"></circle>
+                <circle class="accent" cx="31" cy="36" r="2"></circle>
+                <path d="M58 19h5M58 28h5M58 37h5"></path>
+              </svg>
+              <span>NUC / Mini PC</span>
+            </a>
+            <a class="business-card" href="#area-aio">
+              <svg class="business-icon" viewBox="0 0 72 56" aria-hidden="true">
+                <rect x="10" y="9" width="52" height="31" rx="3"></rect>
+                <path d="M27 48h18M36 40v8"></path>
+                <rect class="accent-fill" x="48" y="15" width="6" height="6"></rect>
+                <path d="M18 17h18M18 25h26M18 33h14"></path>
+              </svg>
+              <span>AIO all-in-one</span>
+            </a>
+            <a class="business-card" href="#area-servidores">
+              <svg class="business-icon" viewBox="0 0 72 56" aria-hidden="true">
+                <rect x="15" y="8" width="42" height="11" rx="2"></rect>
+                <rect x="15" y="23" width="42" height="11" rx="2"></rect>
+                <rect x="15" y="38" width="42" height="11" rx="2"></rect>
+                <path d="M23 14h17M23 29h17M23 44h17"></path>
+                <circle class="accent" cx="49" cy="14" r="2"></circle>
+                <circle class="accent" cx="49" cy="29" r="2"></circle>
+                <circle class="accent" cx="49" cy="44" r="2"></circle>
+              </svg>
+              <span>Servidores</span>
+            </a>
+            <a class="business-card" href="#area-hardware">
+              <svg class="business-icon" viewBox="0 0 72 56" aria-hidden="true">
+                <rect x="26" y="13" width="24" height="24" rx="3"></rect>
+                <path d="M18 18h8M18 26h8M18 34h8M50 18h8M50 26h8M50 34h8M31 5v8M38 5v8M45 5v8M31 37v8M38 37v8M45 37v8"></path>
+                <rect class="accent-fill" x="33" y="20" width="10" height="10"></rect>
+              </svg>
+              <span>Hardware</span>
+            </a>
+          </div>
+        </div>
+      </section>
+
+
+      <section class="products-section catalog-feed-section is-catalog-sidebar-collapsed" id="produtos" aria-labelledby="catalog-feed-title" data-products-module>
+        <div class="shell">
+          <div class="catalog-feed-card">
+            <div class="catalog-feed-bar">
+              <div class="catalog-feed-heading" role="tablist" aria-label="Selecionar listagem de produtos">
+                <button class="is-active" id="catalog-feed-title" type="button" role="tab" aria-selected="true" data-products-feed="arrivals">Acabados de Chegar</button>
+                <button type="button" role="tab" aria-selected="false" data-products-feed="news">Novidades</button>
+              </div>
+
+              <div class="catalog-feed-tools">
+                <div class="catalog-view-toggle" aria-label="Alternar visualização de produtos">
+                  <button type="button" aria-label="Ver em lista" aria-pressed="false" data-products-view="list">
+                    <span class="list-view-icon" aria-hidden="true"></span>
+                  </button>
+                  <button class="is-active" type="button" aria-label="Ver em ícones" aria-pressed="true" data-products-view="grid">
+                    <span class="grid-view-icon" aria-hidden="true"></span>
+                  </button>
+                </div>
+
+                <div class="catalog-feed-filters" aria-label="Filtrar produtos por categoria">
+                  <button class="is-active" type="button" data-products-filter="Todos">Todos</button>
+                  <button type="button" data-products-filter="Hardware">Hardware</button>
+                  <button type="button" data-products-filter="PC">PC</button>
+                  <button type="button" data-products-filter="Servidores">Servidores</button>
+                  <button type="button" data-products-filter="Periféricos">Periféricos</button>
+                  <button type="button" data-products-filter="Redes">Redes</button>
+                  <button type="button" data-products-filter="Electrónica">Electrónica</button>
+                </div>
+
+                <select class="catalog-period" aria-label="Período de produtos" data-products-period>
+                  <option>2 dias</option>
+                  <option>1 semana</option>
+                  <option>4 semanas</option>
+                </select>
+
+                <button class="catalog-excel" type="button" aria-label="Descarregar lista selecionada em Excel" data-products-export></button>
+                <button class="catalog-collapse" type="button" aria-label="Recolher produtos" aria-expanded="true" aria-controls="catalog-feed-results" data-products-collapse>
+                  <span aria-hidden="true"></span>
+                </button>
+              </div>
+            </div>
+
+            <div class="catalog-feed-panel" id="catalog-feed-results" data-products-panel>
+              <nav class="catalog-guide-line" aria-label="Guia de navegação do catálogo" data-catalog-guide>
+                <span>Hardware</span>
+                <span aria-hidden="true">/</span>
+                <span>Componentes</span>
+                <span aria-hidden="true">/</span>
+                <span>Produtos</span>
+              </nav>
+
+              <div class="catalog-feed-layout">
+                <button class="catalog-mobile-filter-button" type="button" aria-expanded="false" aria-controls="catalog-sidebar" data-catalog-sidebar-toggle>
+                  Filtrar catálogo
+                </button>
+                <button class="catalog-sidebar-backdrop" type="button" aria-label="Fechar filtros do catálogo" data-catalog-sidebar-backdrop hidden></button>
+                <aside class="catalog-sidebar" id="catalog-sidebar" aria-label="Filtros do catálogo">
+                  <div class="catalog-sidebar-header">
+                    <h3>Filtrar catálogo</h3>
+                    <div class="catalog-sidebar-actions">
+                      <button type="button" data-catalog-clear>Limpar</button>
+                      <button class="catalog-sidebar-close" type="button" aria-label="Fechar filtros" data-catalog-sidebar-close></button>
+                    </div>
+                  </div>
+
+                  <form class="catalog-sidebar-search" role="search" data-products-search>
+                    <label for="catalog-sidebar-query">Pesquisar nos produtos</label>
+                    <input
+                      id="catalog-sidebar-query"
+                      name="catalog-query"
+                      type="search"
+                      placeholder="Referência, marca ou produto"
+                      autocomplete="off"
+                      data-products-search-input
+                    />
+                  </form>
+
+                  <details class="catalog-filter-group" open>
+                    <summary>Marcas</summary>
+                    <div class="catalog-filter-options" data-catalog-options="brand"></div>
+                  </details>
+
+                  <details class="catalog-filter-group" open>
+                    <summary>Famílias</summary>
+                    <div class="catalog-filter-options" data-catalog-options="family"></div>
+                  </details>
+
+                  <details class="catalog-filter-group" open>
+                    <summary>Tipo de produto</summary>
+                    <div class="catalog-filter-options" data-catalog-options="type"></div>
+                  </details>
+                </aside>
+
+                <div class="catalog-feed-results">
+                  <div class="catalog-results-toolbar">
+                    <div class="catalog-results-controls">
+                      <button class="catalog-top-filter-toggle" type="button" aria-expanded="false" aria-controls="catalog-top-filters" data-catalog-top-toggle>
+                        <span class="catalog-top-filter-icon" aria-hidden="true"></span>
+                        <span data-catalog-top-toggle-label>Filtros técnicos</span>
+                      </button>
+
+                      <strong data-catalog-results-count>0 produtos</strong>
+
+                      <label class="catalog-sort-control">
+                        <span>Classificação:</span>
+                        <select aria-label="Ordenar produtos" data-catalog-sort>
+                          <option value="recent">Data de publicação</option>
+                          <option value="brand">Marca A-Z</option>
+                          <option value="price-asc">Preço: menor primeiro</option>
+                          <option value="price-desc">Preço: maior primeiro</option>
+                        </select>
+                      </label>
+                    </div>
+
+                    <div class="catalog-top-filter-shell is-collapsed" data-catalog-top-filters-shell>
+                      <div class="catalog-top-filters" id="catalog-top-filters" aria-label="Filtros rápidos do catálogo" data-catalog-top-filters>
+                        <button class="catalog-top-filter-close" type="button" aria-label="Fechar filtros rápidos" data-catalog-top-close></button>
+                      <label class="catalog-top-check">
+                        <input type="checkbox" data-catalog-availability />
+                        <span>Disponível imediatamente</span>
+                      </label>
+
+                      <label class="catalog-top-select">
+                        <span>Fabricante</span>
+                        <select data-catalog-brand-select aria-label="Filtrar por fabricante">
+                          <option value="">Todos os fabricantes</option>
+                        </select>
+                      </label>
+
+                      <label class="catalog-top-select">
+                        <span>Preço</span>
+                        <select data-catalog-price-range aria-label="Filtrar por preço">
+                          <option value="">Todos os preços</option>
+                          <option value="under-75">Até €75</option>
+                          <option value="75-150">€75 a €150</option>
+                          <option value="150-plus">Mais de €150</option>
+                        </select>
+                      </label>
+
+                      <label class="catalog-top-select">
+                        <span>Base</span>
+                        <select data-catalog-text-filter aria-label="Filtrar por base">
+                          <option value="">Todas as bases</option>
+                          <option value="H610">H610</option>
+                          <option value="B760">B760</option>
+                          <option value="Z890">Z890</option>
+                        </select>
+                      </label>
+
+                      <label class="catalog-top-select">
+                        <span>Conjunto de chips</span>
+                        <select data-catalog-text-filter aria-label="Filtrar por conjunto de chips">
+                          <option value="">Todos os chipsets</option>
+                          <option value="Intel">Intel</option>
+                          <option value="AMD">AMD</option>
+                          <option value="H610">H610</option>
+                          <option value="B760">B760</option>
+                        </select>
+                      </label>
+
+                      <label class="catalog-top-select">
+                        <span>Fator de forma</span>
+                        <select data-catalog-text-filter aria-label="Filtrar por fator de forma">
+                          <option value="">Todos os formatos</option>
+                          <option value="MATX">MATX</option>
+                          <option value="MINI ITX">Mini ITX</option>
+                          <option value="ATX">ATX</option>
+                        </select>
+                      </label>
+
+                      <label class="catalog-top-select">
+                        <span>Espaços de armazenamento</span>
+                        <select data-catalog-text-filter aria-label="Filtrar por espaços de armazenamento">
+                          <option value="">Todos</option>
+                          <option value="M.2">M.2</option>
+                          <option value="SATA">SATA</option>
+                        </select>
+                      </label>
+
+                      <label class="catalog-top-select">
+                        <span>Tipo de armazenamento</span>
+                        <select data-catalog-text-filter aria-label="Filtrar por tipo de armazenamento">
+                          <option value="">Todos</option>
+                          <option value="SSD">SSD</option>
+                          <option value="HDD">HDD</option>
+                          <option value="NVME">NVMe</option>
+                        </select>
+                      </label>
+
+                      <label class="catalog-top-select">
+                        <span>Gráfico interno</span>
+                        <select data-catalog-text-filter aria-label="Filtrar por gráfico interno">
+                          <option value="">Todos</option>
+                          <option value="HDMI">HDMI</option>
+                          <option value="VGA">VGA</option>
+                          <option value="DP">DisplayPort</option>
+                        </select>
+                      </label>
+
+                        <button class="catalog-show-products" type="button" data-catalog-apply>Mostrar produtos</button>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="products-grid is-grid-view" data-products-grid aria-live="polite"></div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="destaques" class="daily-promos-section" aria-labelledby="daily-promos-title">
+        <div class="shell">
+          <h2 id="daily-promos-title">PROMOÇÕES DO DIA</h2>
+          <div class="daily-promos-carousel" data-promos-carousel>
+            <div class="daily-promos-track" data-promos-track>
+              <article class="promo-card">
+                <h3>PRIME H610M-R ASUS</h3>
+                <img src="./assets/promo-prime-h610m-r-asus.webp" alt="PRIME H610M-R ASUS" />
+                <a href="https://www.niposom.pt/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=39506&category_id=4694&option=com_virtuemart&Itemid=64">Saiba Mais</a>
+              </article>
+              <article class="promo-card">
+                <h3>EUROSYS BAREBONE 2</h3>
+                <img src="./assets/promo-eurosys-barebone-2.webp" alt="EUROSYS BAREBONE 2" />
+                <a href="https://www.niposom.pt/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=907&category_id=833&option=com_virtuemart&Itemid=64">Saiba Mais</a>
+              </article>
+              <article class="promo-card">
+                <h3>NUC N5095 WIN11P</h3>
+                <img src="./assets/promo-nuc-n5095.webp" alt="NUC N5095 WIN11P" />
+                <a href="https://www.niposom.pt/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=40161&category_id=836&option=com_virtuemart&Itemid=64">Saiba Mais</a>
+              </article>
+              <article class="promo-card">
+                <h3>NUC 3500 AMD WIN11PRO</h3>
+                <img src="./assets/promo-nuc-3500.webp" alt="NUC 3500 AMD WIN11PRO" />
+                <a href="https://www.niposom.pt/index.php?page=shop.product_details&flypage=flypage.tpl&product_id=40130&category_id=836&option=com_virtuemart&Itemid=64">Saiba Mais</a>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="partner-brands-section" id="parceiros-marcas" aria-labelledby="partner-brands-title">
+        <div class="shell">
+          <h2 id="partner-brands-title">PARCEIROS E MARCAS</h2>
+          <div class="partner-brands-carousel" data-brands-carousel>
+            <div class="partner-brands-track" data-brands-track>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8402&Itemid=64"><img src="./assets/brand-logos/adata.jpg" alt="ADATA" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8676&Itemid=64"><img src="./assets/brand-logos/aerocool.jpg" alt="AeroCool" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8025&Itemid=64"><img src="./assets/brand-logos/amd.jpg" alt="AMD" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8403&Itemid=64"><img src="./assets/brand-logos/aoc.jpg" alt="AOC" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8051&Itemid=64"><img src="./assets/brand-logos/asrock.jpg" alt="ASRock" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8027&Itemid=64"><img src="./assets/brand-logos/asus.jpg" alt="ASUS" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8507&Itemid=64"><img src="./assets/brand-logos/asustor.jpg" alt="ASUSTOR" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8044&Itemid=64"><img src="./assets/brand-logos/blueray.jpg" alt="BlueRay" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8525&Itemid=64"><img src="./assets/brand-logos/chieftec.jpg" alt="Chieftec" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8432&Itemid=64"><img src="./assets/brand-logos/crucial.jpg" alt="Crucial" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8459&Itemid=64"><img src="./assets/brand-logos/ecs.jpg" alt="ECS Elitegroup" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8290&Itemid=64"><img src="./assets/brand-logos/fsp.jpg" alt="FSP Group" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8015&Itemid=64"><img src="./assets/brand-logos/gigabyte.jpg" alt="Gigabyte" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8441&Itemid=64"><img src="./assets/brand-logos/gskill.jpg" alt="G.Skill" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8064&Itemid=64"><img src="./assets/brand-logos/hannspree.jpg" alt="HANNspree" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8095&Itemid=64"><img src="./assets/brand-logos/hp.jpg" alt="HP" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8679&Itemid=64"><img src="./assets/brand-logos/inno3d.jpg" alt="INNO3D" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8012&Itemid=64"><img src="./assets/brand-logos/intel.jpg" alt="Intel" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8684&Itemid=64"><img src="./assets/brand-logos/kfa2.jpg" alt="KFA2" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8056&Itemid=64"><img src="./assets/brand-logos/kingston.jpg" alt="Kingston Technology" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8681&Itemid=64"><img src="./assets/brand-logos/lexar.jpg" alt="Lexar" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8666&Itemid=64"><img src="./assets/brand-logos/marsgaming.jpg" alt="Mars Gaming" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8097&Itemid=64"><img src="./assets/brand-logos/microsoft.jpg" alt="Microsoft" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8487&Itemid=64"><img src="./assets/brand-logos/minix.jpg" alt="MINIX" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8106&Itemid=64"><img src="./assets/brand-logos/mkplus.jpg" alt="MKPlus" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8322&Itemid=64"><img src="./assets/brand-logos/msi.png" alt="MSI" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8019&Itemid=64"><img src="./assets/brand-logos/ntech.jpg" alt="NTech" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8492&Itemid=64"><img src="./assets/brand-logos/nzxt.jpg" alt="NZXT" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8923&Itemid=64"><img src="./assets/brand-logos/pny.jpg" alt="PNY" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8424&Itemid=64"><img src="./assets/brand-logos/shuttle.jpg" alt="Shuttle" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8050&Itemid=64"><img src="./assets/brand-logos/toshiba.jpg" alt="Toshiba" /></a>
+              <a class="partner-brand-card" href="https://www.niposom.pt/index.php?option=com_virtuemart&page=shop.browse&manufacturer_id=8111&Itemid=64"><img src="./assets/brand-logos/tplink.jpg" alt="TP-Link" /></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="conversion-section" aria-label="Newsletter e programa de parceiros">
+        <article class="conversion-panel conversion-newsletter">
+          <div class="conversion-content">
+            <h2>Quer ser o primeiro a receber as nossas novidades?</h2>
+            <form class="newsletter-form" data-newsletter-form>
+              <label class="sr-only" for="newsletter-email">O seu email profissional</label>
+              <input id="newsletter-email" name="email" type="email" placeholder="O seu email profissional" autocomplete="email" required />
+              <button type="submit" data-newsletter-submit>Subscrever</button>
+            </form>
+            <p class="conversion-feedback" aria-live="polite" data-newsletter-feedback></p>
+          </div>
+        </article>
+
+        <article class="conversion-panel conversion-partner" id="tornar-se-parceiro">
+          <div class="conversion-content">
+            <p>Novos Clientes</p>
+            <h2>Torne-se o nosso parceiro</h2>
+            <a href="#tornar-se-parceiro">Preencher o formulário</a>
+          </div>
+        </article>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-main">
+        <div class="footer-brand-column">
+          <a class="footer-brand" href="./index.html" aria-label="Niposom início">
+            <img src="./assets/niposom-mark.png" alt="Niposom" />
+          </a>
+          <p>Distribuição de tecnologia, componentes e soluções profissionais para revendedores, integradores e empresas.</p>
+          <address>
+            <strong>Lisboa — Sede</strong>
+            <span>Rua Humberto Cruz, 4</span>
+            <span>1900-260 Lisboa</span>
+          </address>
+          <a href="tel:+351218440200">+351 218 440 200</a>
+          <a href="mailto:comercial@niposom.com">comercial@niposom.com</a>
+          <p class="footer-hours">2ª a 6ª: 09:00–13:00 / 14:00–19:00</p>
+        </div>
+
+        <nav class="footer-column" aria-labelledby="footer-company-title">
+          <h2 id="footer-company-title"><button class="footer-toggle" type="button" aria-expanded="false" data-footer-toggle>Niposom</button></h2>
+          <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=5&amp;Itemid=42">A empresa</a>
+          <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=179&amp;Itemid=86">Missão</a>
+          <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=183&amp;Itemid=89">Áreas de negócio</a>
+          <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=185&amp;Itemid=90">Projetos especiais</a>
+          <a href="https://form.jotform.com/241634845090053">Carreiras</a>
+          <a href="https://www.niposom.pt/index.php?option=com_contact&amp;view=contact&amp;id=1:niposom&amp;catid=12:contacts&amp;Itemid=18">Contactos</a>
+        </nav>
+
+        <nav class="footer-column" aria-labelledby="footer-support-title">
+          <h2 id="footer-support-title"><button class="footer-toggle" type="button" aria-expanded="false" data-footer-toggle>Compras e suporte</button></h2>
+          <a href="#produtos">Catálogo de produtos</a>
+          <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=178&amp;Itemid=174">Catálogos PDF</a>
+          <a href="http://www.niposom.pt/site_rma/">Suporte e RMA</a>
+          <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=181&amp;Itemid=92">Garantia e assistência</a>
+          <a href="#tornar-se-parceiro">Tornar-se parceiro</a>
+          <button type="button" data-account-toggle aria-expanded="false" aria-controls="account-panel">Área de cliente</button>
+        </nav>
+
+        <nav class="footer-column footer-stores" aria-labelledby="footer-stores-title">
+          <h2 id="footer-stores-title"><button class="footer-toggle" type="button" aria-expanded="false" data-footer-toggle>Lojas Niposom</button></h2>
+          <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=96&amp;Itemid=108">
+            <strong>Lisboa — Sede</strong>
+            <span>Rua Humberto Cruz, 4</span>
+          </a>
+          <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=189&amp;Itemid=109">
+            <strong>Lisboa — Venda Direta</strong>
+            <span>Largo Casal Vistoso, 1 B</span>
+          </a>
+          <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=99&amp;Itemid=110">
+            <strong>Guarda</strong>
+            <span>Av. Cidade de Bejar, 10 R/C Esq.</span>
+          </a>
+          <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=100&amp;Itemid=112">
+            <strong>Castelo Branco</strong>
+            <span>Praceta Dr. Manuel Pires Bento, Lote 14</span>
+          </a>
+          <a href="https://www.niposom.pt/index.php?option=com_content&amp;view=article&amp;id=101&amp;Itemid=113">
+            <strong>Aveiro</strong>
+            <span>Rua Dr. Mário Sacramento, 141</span>
+          </a>
+        </nav>
+
+        <nav class="footer-column" aria-labelledby="footer-legal-title">
+          <h2 id="footer-legal-title"><button class="footer-toggle" type="button" aria-expanded="false" data-footer-toggle>Informação legal</button></h2>
+          <a href="#termos-condicoes">Termos e condições</a>
+          <a href="#politica-privacidade">Política de privacidade</a>
+          <a href="#politica-cookies">Política de cookies</a>
+          <a href="#resolucao-litigios">Resolução de litígios</a>
+          <a href="https://www.livroreclamacoes.pt/inicio">Livro de Reclamações</a>
+          <a href="https://www.facebook.com/niposom">Facebook</a>
+        </nav>
+      </div>
+
+      <div class="footer-bottom">
+        <div class="shell">
+          <p>© 2026 Niposom. Todos os direitos reservados.</p>
+          <p>Preços, disponibilidade e condições sujeitos a confirmação comercial.</p>
+        </div>
+      </div>
+    </footer>
+
+    <script src="./assets/products-data.js?v=20260905-ean-h610"></script>
+    <script src="./assets/production-catalog.js?v=1"></script>
+    <script src="./assets/home-mobile-data.js"></script>
+    <script src="./header.js?v=20261204-filters"></script>
+    <script src="./product-page.js?v=2"></script>
+  <script src="./category-explorer.js?v=7"></script>
+<script src="./product-card.js?v=2"></script>
+<script src="./home-feeds.js?v=22"></script>
+<script src="./assets/brands-data.js?v=1"></script>
+<script src="./brands-page.js?v=3"></script>
+<script src="./catalog-banners.js?v=2"></script>
+<script src="./catalog-page.js?v=25"></script>
+<script src="./comparator.js?v=6"></script>
+<script src="./media-page.js?v=2"></script>
+<script src="./header-navigation.js?v=2"></script>
+<script src="./mobile-density.js?v=4"></script>
+<script src="./builder.js?v=1"></script>
+<script src="./menu-d.js"></script></body>
+</html>

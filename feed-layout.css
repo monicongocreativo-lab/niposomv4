@@ -1,0 +1,155 @@
+/* Novidades / Acabados de Chegar — 01 December layout. */
+.home-feed-toolbar h2{font-size:15px;text-align:left;flex:1;min-width:170px}
+.feed-image-options{display:flex;align-items:center;gap:7px;border:0;padding:0;margin:0;font-size:10px;white-space:nowrap;color:#56687c}
+.feed-image-options legend{float:left;padding:0;margin-right:5px}.feed-image-options label{display:flex;align-items:center;gap:3px}.feed-image-options input{margin:0;accent-color:#e50015}
+.home-feed .feed-product{grid-template-columns:1fr 1fr;grid-template-areas:'brand brand' 'selection selection' 'media summary' 'desc price' 'identifiers identifiers' 'category category' 'stock buy';gap:7px 10px;padding:0 10px 10px;align-items:start}
+.home-feed .feed-brand{grid-area:brand;background:#dce1e2;color:#4f565e;margin:0 -10px;padding:4px 10px;font-size:12px;text-align:center}
+.home-feed .feed-selection{grid-area:selection;display:flex;align-items:center;gap:7px;min-width:0}
+.home-feed .feed-badge,.home-feed .feed-favorite{position:static}.home-feed .feed-badge{font-size:8px}.home-feed .feed-favorite{font-size:18px;line-height:1}.home-feed .feed-compare{font-size:9px;padding:3px 0;margin-left:auto}
+.home-feed .feed-media{padding:0;grid-area:media}.home-feed .feed-media img{height:110px}
+.home-feed .feed-summary{grid-area:summary;font-size:11px;line-height:1.45;font-weight:400;margin:0;display:-webkit-box;-webkit-line-clamp:7;-webkit-box-orient:vertical;overflow:hidden;overflow-wrap:anywhere;color:#556171}
+.feed-summary a{display:inline-flex;align-items:center;justify-content:center;border-radius:50%;width:17px;height:17px;background:#dbe3e8;color:#284e71}
+.home-feed .feed-description{grid-area:desc;font-size:11px;line-height:1.4;font-weight:400;margin:0;align-self:center}
+.home-feed .feed-price{grid-area:price;align-self:end;font-size:12px;font-weight:500;color:#808080;text-align:right;white-space:normal}.home-feed .feed-price small{font-size:9px}
+.home-feed .feed-identifiers{grid-area:identifiers;display:grid;grid-template-columns:1fr 1fr;gap:3px 10px;margin:0;font-size:9px;font-weight:400;line-height:1.4;color:#617187;min-width:0}
+.home-feed .feed-identifiers>div{display:grid;grid-template-columns:auto minmax(0,1fr);gap:4px;min-width:0}.home-feed .feed-identifiers dt{font-weight:600}.home-feed .feed-identifiers dd{margin:0;overflow-wrap:anywhere}
+.home-feed .feed-category{grid-area:category;justify-self:start;font-size:9px;text-transform:none;font-weight:600;border-radius:3px;margin:0}
+.feed-stock-meter{grid-area:stock;align-self:center;min-width:0}.feed-stock-meter>span{display:flex;gap:3px}.feed-stock-meter i{width:7px;height:7px;border:1px solid #aeb8bf;border-radius:50%;display:block}.feed-stock-meter i.is-filled{background:#69dd18;border-color:#56c40f}.feed-stock-meter small{font-size:8px;display:block;margin-top:3px;color:#7a8796}
+.home-feed .feed-buy{grid-area:buy;grid-column:auto;justify-self:end}.header-v3 .home-feed .feed-buy .product-add{background:#ccc;color:#4d4d4d;min-width:40px;height:28px;min-height:28px}.header-v3 .home-feed .feed-buy .product-add:hover{background:#1f5fae;color:white}
+.home-product-feeds[data-client=false] .home-feed[data-view=grid] .feed-buy,.home-product-feeds[data-client=false] .home-feed[data-view=grid] .feed-stock-meter,.home-product-feeds[data-client=false] .home-feed[data-view=grid] .feed-category{display:none}
+.home-feed[data-image=none] .feed-media{display:none}.home-feed[data-view=grid][data-image=none] .feed-product{grid-template-areas:'brand brand' 'selection selection' 'summary summary' 'desc price' 'identifiers identifiers' 'category category' 'stock buy'}
+.home-feed[data-view=grid][data-image=none] .feed-summary{-webkit-line-clamp:4;min-height:4em}
+.home-feed[data-view=list] .feed-list-heading,.home-feed[data-view=list] .feed-product{grid-template-columns:85px 90px 110px minmax(180px,1fr) 85px 135px 85px;gap:8px 10px}
+.home-feed[data-view=list] .feed-product{grid-template-areas:'media brand category desc price buy stock' 'selection brand category identifiers price buy stock';align-items:center;padding:12px 10px;min-height:90px}
+.home-feed[data-view=list] .feed-brand{background:none;margin:0;padding:0;text-align:left;color:#c50821;font-size:11px;overflow-wrap:anywhere}
+.home-feed[data-view=list] .feed-media img{height:45px}.home-feed[data-view=list] .feed-category{display:block;font-size:9px}
+.home-feed[data-view=list] .feed-summary,.home-feed[data-view=list] .feed-badge{display:none}
+.home-feed[data-view=list] .feed-selection{gap:4px}.home-feed[data-view=list] .feed-favorite{font-size:16px}.home-feed[data-view=list] .feed-compare{font-size:9px;white-space:normal;margin:0}
+.home-feed[data-view=list] .feed-description{font-size:12px;line-height:1.4}
+.home-feed[data-view=list] .feed-identifiers{display:flex;flex-wrap:wrap;gap:4px 12px;font-size:9px;align-self:start}
+.home-feed[data-view=list] .feed-identifiers>div{display:flex;gap:4px;min-width:0}.home-feed[data-view=list] .feed-identifiers dt{font-weight:500}.home-feed[data-view=list] .feed-identifiers dd{overflow-wrap:anywhere}
+.home-feed[data-view=list][data-image=none] .feed-product{grid-template-areas:'selection brand category desc price buy stock' 'selection brand category identifiers price buy stock'}
+.feed-carousel-controls{display:flex;gap:6px;align-items:center}.feed-carousel-controls[hidden]{display:none}.feed-carousel-controls button{border:1px solid #cbd6df;border-radius:4px;padding:5px 10px;background:#fff;color:#25496c;font:inherit;cursor:pointer;min-height:30px}
+.home-feed[data-collapsed=true] .home-feed-products{display:grid;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:calc((100% - 36px)/4);gap:12px;overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-width:thin;padding:10px}
+.home-feed[data-collapsed=true] .feed-product{scroll-snap-align:start;height:100%}.home-feed[data-collapsed=true] .feed-list-heading{display:none}
+@media(max-width:1100px){
+ .home-feed-toolbar{flex-wrap:wrap}.home-feed-toolbar h2{font-size:16px}.home-feed .feed-departments{order:5;flex-basis:100%;overflow:auto}
+ .home-feed[data-view=list] .feed-list-heading{display:none}
+ .home-feed[data-view=list] .feed-product{grid-template-columns:78px 110px minmax(0,1fr) 140px;grid-template-areas:'media brand desc price' 'media category identifiers buy' 'selection stock identifiers buy';gap:8px 12px}
+ .home-feed[data-view=list][data-image=none] .feed-product{grid-template-columns:110px minmax(0,1fr) 140px;grid-template-areas:'brand desc price' 'category identifiers buy' 'selection identifiers stock'}
+ .home-feed[data-collapsed=true] .home-feed-products{grid-auto-columns:calc((100% - 24px)/3)}
+}
+@media(max-width:700px){
+ .home-feed-toolbar h2{flex-basis:100%;font-size:18px}.feed-image-options{font-size:11px}.home-feed-toolbar{gap:8px;padding:10px}
+ .home-feed .feed-product{grid-template-columns:1fr;grid-template-areas:'brand' 'selection' 'media' 'summary' 'desc' 'price' 'identifiers' 'category' 'stock' 'buy';padding-inline:8px;gap:7px}.home-feed .feed-brand{margin-inline:-8px}.home-feed .feed-summary{-webkit-line-clamp:3;font-size:10px}.home-feed .feed-media img{height:90px}.home-feed .feed-selection{flex-wrap:wrap}.home-feed .feed-compare{font-size:9px}.home-feed .feed-identifiers{grid-template-columns:1fr;font-size:10px}.home-feed .feed-price{text-align:left}
+ .home-feed[data-view=grid][data-image=none] .feed-product{grid-template-areas:'brand' 'selection' 'summary' 'desc' 'price' 'identifiers' 'category' 'stock' 'buy'}
+ .home-feed[data-view=list] .feed-product{grid-template-columns:68px minmax(0,1fr);grid-template-areas:'media brand' 'media category' 'selection desc' 'selection identifiers' 'stock identifiers' 'price buy';gap:7px 12px;padding:14px 12px;align-items:start}
+ .home-feed[data-view=list][data-image=none] .feed-product{grid-template-columns:68px minmax(0,1fr);grid-template-areas:'brand category' 'selection desc' 'selection identifiers' 'stock identifiers' 'price buy'}
+ .home-feed[data-view=list] .feed-selection{display:flex;flex-wrap:wrap}.home-feed[data-view=list] .feed-identifiers{display:grid;grid-template-columns:1fr;gap:4px;font-size:11px}.home-feed[data-view=list] .feed-identifiers>div{display:grid;grid-template-columns:44px minmax(0,1fr);gap:5px}.home-feed[data-view=list] .feed-identifiers dt{font-size:10px}.home-feed[data-view=list] .feed-description{font-size:12px}.home-feed[data-view=list] .feed-price{align-self:center}.home-feed[data-view=list] .feed-buy{align-self:center}
+ .home-feed[data-collapsed=true] .home-feed-products{grid-auto-columns:calc((100% - 12px)/2)}
+}
+@media(max-width:420px){.home-feed[data-collapsed=true] .home-feed-products{grid-auto-columns:82%}}
+
+.feed-image-options input { color-scheme:light; appearance:none; width:12px; height:12px; border:1px solid #9faeba; border-radius:50%; background:#fff; }
+.feed-image-options input:checked { border-color:#e50015; background:radial-gradient(circle,#e50015 0 3px,#fff 3.5px); }
+.feed-image-options input:focus-visible { outline:2px solid #1f5fae; outline-offset:2px; }
+.home-feed[data-view=list] .feed-price { align-self:center; }
+
+/* 01-12-dev02: alignment guides are structural, never drawn as cell borders. */
+.home-feed .feed-row-check { display:none; }
+.home-feed .feed-badge { grid-area:badge; justify-self:start; align-self:center; }
+.home-feed[data-view=grid] .feed-product { grid-template-columns:repeat(6,minmax(0,1fr)); grid-template-areas:'brand brand brand brand brand brand' 'badge badge stock summary summary summary' 'media media media summary summary summary' 'identifiers identifiers identifiers identifiers identifiers identifiers' 'desc desc desc desc price price' 'category category selection selection buy buy'; gap:10px 6px; padding:0 10px 10px; grid-template-rows:auto auto minmax(100px,1fr) auto auto auto; }
+.home-feed[data-view=grid] .feed-brand { font-size:12px; font-weight:700; padding-block:5px; }
+.home-feed[data-view=grid] .feed-summary { font-size:11px; line-height:1.45; color:#4e5965; padding-top:2px; -webkit-line-clamp:9; }
+.home-feed[data-view=grid] .feed-description { font-size:10px; font-weight:600; line-height:1.45; align-self:center; }
+.home-feed[data-view=grid] .feed-price { font-size:11px; font-weight:400; align-self:center; }
+.home-feed[data-view=grid] .feed-price small { font-size:9px; }
+.home-feed[data-view=grid] .feed-identifiers { display:grid; grid-template-columns:1fr 1fr; gap:4px 12px; padding-block:8px; font-size:9px; }
+.home-feed[data-view=grid] .feed-identifiers>div:nth-child(2) { grid-row:2; grid-column:1; }
+.home-feed[data-view=grid] .feed-identifiers>div:nth-child(3) { grid-row:1; grid-column:2; }
+.home-feed[data-view=grid] .feed-selection { align-self:center; justify-self:center; flex-wrap:nowrap; gap:8px; }
+.home-feed[data-view=grid] .feed-selection .feed-compare { font-size:0; width:24px; height:26px; padding:0; margin:0; }
+.home-feed[data-view=grid] .feed-selection .feed-compare::before { content:'⇆'; font-size:18px; }
+.home-feed[data-view=grid] .feed-favorite { width:24px; height:26px; padding:0; }
+.home-feed[data-view=grid] .feed-category { font-size:8px; padding:4px; align-self:center; overflow-wrap:anywhere; }
+.home-feed[data-view=grid] .feed-stock-meter { justify-self:end; }
+.home-feed[data-view=grid] .feed-stock-meter i { width:5px; height:5px; }
+.home-feed[data-view=grid] .feed-stock-meter>span { gap:1px; }
+.home-feed[data-view=grid] .feed-stock-meter small { font-size:7px; }
+.home-feed[data-view=grid] .feed-buy { align-self:center; }
+.header-v3 .home-feed[data-view=grid] .feed-buy .quantity-control { width:48px; flex-basis:48px; grid-template-columns:12px minmax(0,1fr) 12px; }
+.header-v3 .home-feed[data-view=grid] .feed-buy .quantity-control button { width:12px; }
+.header-v3 .home-feed[data-view=grid] .feed-buy .product-add { min-width:32px; padding-inline:4px; }
+.home-feed[data-view=grid][data-image=none] .feed-product { grid-template-areas:'brand brand brand brand brand brand' 'badge badge stock stock stock stock' 'summary summary summary summary summary summary' 'identifiers identifiers identifiers identifiers identifiers identifiers' 'desc desc desc desc price price' 'category category selection selection buy buy'; grid-template-rows:auto auto minmax(70px,1fr) auto auto auto; }
+.feed-bulk-actions { display:flex; align-items:center; gap:6px; flex-wrap:wrap; }
+.feed-bulk-actions button { border:0; background:transparent; color:#466b91; font:inherit; font-size:10px; padding:4px; min-height:28px; cursor:pointer; }
+.feed-bulk-actions button:first-child { font-size:20px; }
+.feed-bulk-actions button:disabled { opacity:.45; cursor:default; }
+.feed-bulk-actions small { font-size:10px; color:#53677d; }
+.feed-action-status { margin:0; font-size:12px; color:#31587d; padding:8px 12px; }
+.feed-action-status:empty { display:none; }
+.home-feed[data-view=list] .feed-list-heading,.home-feed[data-view=list] .feed-product { grid-template-columns:92px 85px 100px minmax(180px,1fr) 100px 135px 80px; gap:5px 12px; }
+.home-feed[data-view=list] .feed-product { grid-template-areas:'media brand category desc price buy stock' 'media brand category identifiers price buy stock'; padding:12px 10px 12px 34px; position:relative; min-height:76px; }
+.home-feed[data-view=list] .feed-list-heading { padding-left:34px; font-size:10px; font-weight:600; }
+.home-feed[data-view=list] .feed-row-check { position:absolute; display:flex; align-items:center; justify-content:center; left:2px; top:50%; transform:translateY(-50%); width:28px; height:32px; cursor:pointer; }
+.feed-row-check input { appearance:none; color-scheme:light; width:14px; height:14px; margin:0; border:1px solid #8799a9; border-radius:3px; background:white; cursor:pointer; }
+.feed-row-check input:checked { background:#235888; border-color:#235888; }
+.feed-row-check input:checked::after { content:'✓'; display:block; font-size:12px; line-height:12px; text-align:center; color:white; }
+.feed-row-check input:focus-visible { outline:2px solid #e50015; outline-offset:3px; }
+.home-feed[data-view=list] .feed-selection { display:none; }
+.home-feed[data-view=list] .feed-product.is-selected { background:#f0f5fa; }
+.home-feed[data-view=list] .feed-description { font-size:13px; font-weight:600; line-height:1.4; }
+.home-feed[data-view=list] .feed-identifiers { font-size:10px; gap:4px 12px; color:#647181; }
+.home-feed[data-view=list] .feed-brand { font-size:11px; font-weight:600; }
+.home-feed[data-view=list] .feed-price { font-size:12px; font-weight:600; }
+.home-feed[data-view=list][data-image=none] .feed-product { grid-template-areas:'. brand category desc price buy stock' '. brand category identifiers price buy stock'; }
+.home-feed[data-view=list][data-image=none] .feed-product,.home-feed[data-view=list][data-image=none] .feed-list-heading { grid-template-columns:0 90px 110px minmax(180px,1fr) 100px 135px 80px; }
+.home-feed[data-view=list][data-image=none] .feed-bulk-actions { grid-column:1/3; grid-row:1; transform:translateX(-22px); flex-wrap:nowrap; }
+.home-feed[data-view=list][data-image=none] .feed-list-heading>span:first-of-type { visibility:hidden; }
+.home-feed[data-collapsed=true][data-view=list] .feed-list-heading { display:grid; }
+.home-feed[data-collapsed=true][data-view=list] .home-feed-products { display:block; padding:0; height:var(--feed-row-height,auto); overflow-x:hidden; overflow-y:auto; scroll-snap-type:y mandatory; scrollbar-width:none; }
+.home-feed[data-collapsed=true][data-view=list] .home-feed-products::-webkit-scrollbar { display:none; }
+.home-feed[data-collapsed=true][data-view=list] .feed-product { height:var(--feed-row-height,auto); min-height:76px; scroll-snap-align:start; }
+@media(max-width:1100px) {
+ .home-feed[data-view=list] .feed-list-heading,.home-feed[data-collapsed=true][data-view=list] .feed-list-heading { display:flex; padding:6px 12px; min-height:40px; }
+ .home-feed[data-view=list] .feed-list-heading>span { display:none; }
+ .home-feed[data-view=list] .feed-bulk-actions { gap:10px; transform:none!important; }
+ .feed-bulk-actions button { min-height:32px; padding:4px 8px; font-size:12px; }
+ .home-feed[data-view=list] .feed-product,.home-feed[data-view=list][data-image=none] .feed-product { grid-template-columns:72px 100px minmax(0,1fr) 140px; grid-template-areas:'media brand desc price' 'media category identifiers buy' 'media stock identifiers buy'; gap:6px 12px; padding:14px 12px 14px 36px; }
+ .home-feed[data-view=list][data-image=none] .feed-product { grid-template-columns:100px minmax(0,1fr) 140px; grid-template-areas:'brand desc price' 'category identifiers buy' 'stock identifiers buy'; }
+ .home-feed[data-view=grid] .feed-product { gap:8px 6px; }
+}
+@media(max-width:700px) {
+ .home-feed[data-view=grid] .home-feed-products { grid-template-columns:repeat(2,minmax(0,1fr)); }
+ .home-feed[data-view=grid] .feed-product { grid-template-columns:repeat(2,minmax(0,1fr)); grid-template-areas:'brand brand' 'badge stock' 'media summary' 'identifiers identifiers' 'desc desc' 'price price' 'category selection' 'buy buy'; grid-template-rows:auto auto minmax(90px,1fr) auto auto auto auto auto; padding:0 8px 10px; }
+ .home-feed[data-view=grid] .feed-summary { font-size:10px; -webkit-line-clamp:7; }.home-feed[data-view=grid] .feed-description { font-size:11px; }.home-feed[data-view=grid] .feed-price { font-size:12px; text-align:left; }
+ .home-feed[data-view=grid] .feed-identifiers { grid-template-columns:1fr; font-size:10px; gap:4px; padding-block:5px; }
+ .home-feed[data-view=grid] .feed-identifiers>div:nth-child(n) { grid-column:auto; grid-row:auto; }
+ .home-feed[data-view=grid] .feed-buy { justify-self:end; }.home-feed[data-view=grid] .feed-stock-meter { max-width:100%; }
+ .home-feed[data-view=grid][data-image=none] .feed-product { grid-template-areas:'brand brand' 'badge stock' 'summary summary' 'identifiers identifiers' 'desc desc' 'price price' 'category selection' 'buy buy'; grid-template-rows:auto auto minmax(65px,1fr) auto auto auto auto auto; }
+ .header-v3 .home-feed[data-view=grid] .feed-buy .quantity-control { width:76px; flex-basis:76px; height:30px; grid-template-columns:24px minmax(0,1fr) 24px; }.header-v3 .home-feed[data-view=grid] .feed-buy .quantity-control button { width:24px; }.header-v3 .home-feed[data-view=grid] .feed-buy .product-add { height:30px; min-width:40px; }
+ .home-feed[data-view=list] .feed-product,.home-feed[data-view=list][data-image=none] .feed-product { grid-template-columns:60px minmax(0,1fr); grid-template-areas:'media brand' 'media category' 'media desc' 'stock identifiers' 'price buy'; gap:7px 10px; padding:14px 10px 14px 34px; }
+ .home-feed[data-view=list][data-image=none] .feed-product { grid-template-areas:'brand category' 'desc desc' 'stock identifiers' 'price buy'; }
+ .home-feed[data-view=list] .feed-row-check { top:12px; transform:none; }
+ .home-feed[data-view=list] .feed-description { font-size:12px; font-weight:600; }.home-feed[data-view=list] .feed-identifiers { display:grid; grid-template-columns:1fr; font-size:11px; gap:4px; }.home-feed[data-view=list] .feed-identifiers>div { display:grid; grid-template-columns:42px minmax(0,1fr); }
+ .home-feed[data-view=list] .feed-price { white-space:normal; font-size:11px; }.home-feed[data-view=list] .feed-media img { height:54px; }
+ .home-feed[data-collapsed=true][data-view=grid] .home-feed-products { grid-template-columns:none; }
+}
+@media(max-width:420px) { .home-feed[data-view=grid]:not([data-collapsed=true]) .home-feed-products { grid-template-columns:1fr; }.home-feed[data-view=grid] .feed-summary { font-size:12px; }.home-feed[data-view=grid] .feed-media img { height:110px; } }
+
+@media(min-width:1101px) { .home-feed[data-view=list] .feed-bulk-actions { flex-wrap:nowrap; gap:3px; margin-left:-22px; white-space:nowrap; }.feed-bulk-actions button { padding:3px; }.home-feed[data-view=list] .feed-list-heading { min-height:40px; } }
+.home-feed .feed-product .feed-buy { grid-area:buy; }
+.home-feed[data-view=grid] .feed-selection .feed-compare { order:-1; }
+.home-feed .home-feed-products.is-moving { scroll-snap-type:none!important; scroll-behavior:auto!important; }
+.feed-carousel-position { min-width:46px; text-align:center; font-size:12px; color:#526a80; font-variant-numeric:tabular-nums; }
+.feed-carousel-progress { width:48px; height:3px; border-radius:3px; overflow:hidden; background:#dce5ed; }
+.feed-carousel-progress i { display:block; height:100%; background:#315e8b; transform:scaleX(0); transform-origin:left; }
+.is-autoplaying .feed-carousel-progress i { animation:feed-progress 2s linear infinite; }
+@keyframes feed-progress { to { transform:scaleX(1); } }
+.feed-carousel-controls button { transition:background .15s,color .15s; }
+.feed-carousel-controls button:hover { background:#e9f0f7; color:#163b61; }
+@media(max-width:420px) { .feed-carousel-progress { width:24px; }.feed-carousel-controls { gap:4px; }.feed-carousel-controls button { padding-inline:7px; }.feed-carousel-position { min-width:40px; } }
+@media(prefers-reduced-motion:reduce) { .is-autoplaying .feed-carousel-progress i { animation:none; }.feed-carousel-controls button { transition:none; } }
+
+/* Keep recycled carousel cards from triggering browser scroll anchoring. */
+.home-feed[data-collapsed=true] .home-feed-products { overflow-anchor:none; }

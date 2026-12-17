@@ -1,0 +1,13 @@
+.header-v3 .mobile-menu .mobile-families { display:grid; gap:0; padding:4px 0 8px; }
+.header-v3 .mobile-menu .mobile-direct-family-link { display:block; min-height:40px; padding:11px 16px 11px 24px; color:#405c78; font-size:14px; line-height:1.4; font-weight:400; border:0; border-radius:4px; background:transparent; text-decoration:none; }
+.header-v3 .mobile-menu .mobile-direct-family-link:hover { background:#edf2f7; color:#173c63; }
+.header-v3 .mobile-menu .mobile-direct-family-link:focus-visible { outline:2px solid #1f5fae; outline-offset:-2px; }
+.header-v3 .mobile-menu .mobile-category>summary { min-height:46px; font-size:15px; }
+.header-v3 .mobile-menu .mobile-category[open]>summary { color:#173c63; background:#edf2f7; }
+.header-v3 .site-header .mobile-menu { background:#fff; color:#19314c; color-scheme:light; }
+.header-v3 .mobile-menu .mobile-menu-heading { color:#19314c; border-color:#dde5ed; }
+.header-v3 .mobile-menu [data-mobile-menu-close] { color:#19314c; background:#f3f6f9; border:1px solid #d5dfe8; }
+.header-v3 .mobile-menu .mobile-category>summary,.header-v3 .mobile-menu .mobile-nav-links>a { color:#19314c; text-transform:none; }
+.header-v3 .mobile-menu .mobile-direct-family-link { text-transform:none; }
+.header-v3 .mobile-menu .mobile-quick-toggle { background:#f3f6f9; color:#19314c; border-color:#d5dfe8; }
+.header-v3 .mobile-menu .mobile-category { border-color:#e0e6ed; }
