@@ -55,7 +55,7 @@
 #npdemo.d .bar .dept:after{display:none}
 #npdemo.d .bar>:not(.catalog):is(:hover,[aria-expanded=true]){box-shadow:inset 0 -2px #e50015}
 #npdemo.d .gaming{color:#e50015;font-weight:600}
-#npdemo.d #choices{border-top:1px solid #ddd;color:#222}
+#npdemo.d #choices{background:#f5f5f5;border-top:1px solid #ddd;color:#222}
 #npdemo.d .inside{padding:30px 0 36px;gap:22px}
 #npdemo.d .inside:not(.rail) section{border-right:1px solid #e4e6ea;padding-right:10px}
 #npdemo.d section>strong{display:block;height:35px;font-size:15px}
