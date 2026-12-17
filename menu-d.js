@@ -23,7 +23,9 @@
   const rail=active==='all'||active==='more';
   const list=data[group].map(name=>anchor(family(name),name)).join('');
   const photo=['hardware','office','servers','gaming','ai','hardware','workstation','hardware'][group];
-  const side=names.map((name,i)=>i<data.length&&(active!=='more'||i>=4)?'<button data-group="'+i+'" aria-pressed="'+(i===group)+'">'+icons[i]+name+'<span>›</span></button>':'').join('');
+  const side=names.map((name,i)=>i<data.length&&(active!=='more'||i>=6)?'<button data-group="'+i+'" aria-pressed="'+(i===group)+'">'+icons[i]+name+'<span>›</span></button>':'').join('');
+  const extras='<div class="more-links">'+anchor('./index.html?page=media','Media')+
+    anchor('./index.html#destaques','Promoções')+anchor('./index.html#home-news','Novidades')+'</div>';
   const feature=anchor(family(data[group][0]),'<img alt="" src="./assets/business-'+photo+'.webp"><strong>'+data[group][0]+'　→</strong>','feature');
   if(mode==='d'&&!rail){
    const groups=group===0?[['Componentes',8,9,10,5,6],['Armazenamento',3,11,2],['Caixas e energia',0,1,4],['Imagem',7]]:Array.from({length:Math.min(4,Math.ceil(data[group].length/5))},(_,j)=>{
@@ -33,7 +35,7 @@
    panel.innerHTML='<div class="inside">'+groups.map(([title,...ids])=>'<section><strong>'+title+'</strong>'+ids.map(k=>anchor(family(data[group][k]),data[group][k])).join('')+'</section>').join('')+(group===0?anchor(family('Motherboards'),'<img src="./assets/product-40170.jpg" alt="">Motherboards ASUS →','pick'):'')+'<button data-close aria-label="Fechar">×</button></div>';
    return;
   }
-  panel.innerHTML='<div class="inside '+(rail?'rail':'')+'">'+(rail?'<div class="areas">'+side+'</div>':'')+'<section><div class="line"><strong>'+names[group]+'</strong><button data-close aria-label="Fechar">×</button></div><div class="families">'+list+'</div></section>'+(mode==='b'?'':feature)+'</div>';
+  panel.innerHTML='<div class="inside '+(rail?'rail':'')+'">'+(rail?'<div class="areas">'+side+extras+'</div>':'')+'<section><div class="line"><strong>'+names[group]+'</strong><button data-close aria-label="Fechar">×</button></div><div class="families">'+list+'</div></section>'+(mode==='b'?'':feature)+'</div>';
  }
  function render(){
   nav.className=mode;
@@ -46,7 +48,7 @@
  let timer;
  const cancel=()=>clearTimeout(timer);
  function openGroup(id){
-  active=id;group=id==='more'?4:Number(id);show();
+  active=id;group=id==='more'?6:Number(id);show();
  }
  function close(focus=false){
   cancel();
@@ -54,7 +56,7 @@
   active='';show();
  }
  nav.onclick=e=>{
-  cancel();const btn=e.target.closest('button');if(!btn)return;
+  cancel();if(e.target.closest('a')){close();return;}const btn=e.target.closest('button');if(!btn)return;
   if(btn.hasAttribute('data-close'))return close(true);
   if(btn.hasAttribute('data-group')){group=+btn.dataset.group;show();nav.querySelector('[aria-pressed=true]').focus({preventScroll:true});return}
   const id=btn.dataset.open;

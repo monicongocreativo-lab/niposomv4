@@ -86,3 +86,7 @@
 #npdemo.d #choices a:not(.feature):is(:hover,:focus-visible){background:#eff5fa;color:#064979;text-decoration:none}
 #npdemo.d #choices{max-height:calc(100dvh - 188px)}
 @media(max-width:1240px){#npdemo.d .bar>*{padding-inline:3px}}
+#npdemo.d{border-top:1px solid #ffffffa6}
+#npdemo.d .more-links{margin-top:10px;padding-top:10px;border-top:1px solid #d5dce3}
+#npdemo.d .more-links a{padding:10px;font-size:13px;font-weight:600;border-radius:5px}
+#home-news,#destaques{scroll-margin-top:calc(var(--navigation-height, 193px) + 10px)}
