@@ -35,3 +35,14 @@
  :is(#home-arrivals,#home-news[data-view=grid])[data-view=list] .feed-product{min-height:76px;padding-block:6px}
  :is(#home-arrivals,#home-news[data-view=grid]) .feed-media img{object-fit:contain}
 }
+
+/* Coluna de ações das listagens */
+#home-news[data-view=list] .feed-buy,
+#home-arrivals[data-view=list] .feed-buy,
+#produtos .np-row .np-buy {
+ display:flex;justify-self:stretch;justify-content:center;align-items:center;align-self:center;text-align:center;
+}
+.home-feed[data-view=list] .feed-list-heading>span:nth-last-child(2),
+#produtos .catalog-list-heading>span:nth-last-child(2){
+ justify-self:stretch;text-align:center;align-self:center;
+}
