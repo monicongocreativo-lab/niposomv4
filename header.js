@@ -215,6 +215,7 @@ function setAccountPanel(isOpen) {
     return;
   }
 
+  accountPanel.inert = !isOpen;
   accountPanel.classList.toggle("is-open", isOpen);
   accountToggles.forEach((button) => {
     button.setAttribute("aria-expanded", String(isOpen));
@@ -1941,9 +1942,32 @@ checkoutButton?.addEventListener("click", () => {
 });
 
 if (accountForm) {
-  accountForm.addEventListener("submit", (event) => {
+  const welcome = document.getElementById("welcome");
+  const params = new URLSearchParams(location.search);
+  function showWelcome(name) {
+    document.getElementById("welcome-title").textContent = name ? `Boas-vindas, ${name}!` : "Boas-vindas!";
+    accountForm.reset();
+    welcome.showModal();
+  }
+  // Static demo only. In Lab call showWelcome with the authenticated profile.
+  accountForm.addEventListener("submit", event => {
     event.preventDefault();
+    const first = accountForm.elements.email.value.split(/[.@_+-]/)[0];
+    showWelcome(/^\p{L}{2,22}$/u.test(first) ? first[0].toUpperCase()+first.slice(1) : "");
   });
+  welcome.querySelectorAll("button").forEach(button => button.onclick = () => welcome.close());
+  welcome.onclose = () => {
+    setAccountPanel(false);
+    if (!params.has("welcome") && params.get("client")==="1") return;
+    const url = new URL(location.href);
+    url.searchParams.delete("welcome");
+    url.searchParams.set("client","1");
+    location.replace(url);
+  };
+  if (params.get("welcome")==="demo") {
+    setAccountPanel(true);
+    showWelcome("João");
+  }
 }
 
 document.querySelectorAll("[data-quick-cart]").forEach((form) => {

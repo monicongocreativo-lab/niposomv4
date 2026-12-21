@@ -25,7 +25,7 @@
 <link rel="stylesheet" href="./mobile-density.css?v=27">
 <link rel="stylesheet" href="./showroom.css?v=1">
 <link rel="stylesheet" href="./product-card.css?v=7">
-<link rel="stylesheet" href="./menus.css?v=55"><link rel="stylesheet" href="./arrivals.css?v=22"></head>
+<link rel="stylesheet" href="./menus.css?v=57"><link rel="stylesheet" href="./arrivals.css?v=22"></head>
   <body class="header-v3">
     <header class="site-header" data-site-header>
       <a class="skip-link" href="#main">Saltar para o conteúdo</a>
@@ -120,23 +120,33 @@
           </div>
         </div>
 
-        <div class="shell account-panel" id="account-panel" data-account-panel>
+        <div class="shell account-panel" inert id="account-panel" data-account-panel>
           <form class="account-card" action="#conta" aria-label="Iniciar sessão na área de cliente" data-account-form>
-            <h2>Sign in</h2>
+            <h2>Iniciar sessão</h2><p class="demo-hint">Demonstração · Use apenas dados fictícios.</p>
 
-            <label for="account-email">Email Address:</label>
-            <input id="account-email" name="email" type="email" autocomplete="email" />
+            <label for="account-email">Email</label>
+            <input required id="account-email" name="email" type="email" autocomplete="email" />
 
-            <label for="account-password">Password:</label>
-            <input id="account-password" name="password" type="password" autocomplete="current-password" />
+            <label for="account-password">Palavra-passe</label>
+            <input required id="account-password" name="password" type="password" autocomplete="current-password" />
 
-            <button type="submit">Sign in</button>
+            <button type="submit">Iniciar sessão</button>
 
             <div class="account-actions">
-              <a href="#recuperar-password">Forgot your password?</a>
-              <a href="#criar-conta">Create Account</a>
+              <a href="#recuperar-password">Recuperar palavra-passe</a>
+              <a href="#criar-conta">Criar conta</a>
             </div>
           </form>
+          <dialog id="welcome" aria-labelledby="welcome-title" aria-describedby="welcome-note">
+            <button type="button" class="welcome-close" aria-label="Fechar">×</button>
+            <svg width="68" height="68" viewBox="0 0 68 68" aria-hidden="true">
+              <circle cx="34" cy="34" r="34" fill="#e2f6ec"/><circle cx="34" cy="34" r="24" fill="#008654"/>
+              <path d="M23 34l7 7 15-15" stroke="white" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+            </svg>
+            <h2 id="welcome-title">Boas-vindas!</h2>
+            <p id="welcome-note">Iniciou sessão com sucesso.</p>
+            <button autofocus type="button" class="welcome-go">Continuar a navegar <span aria-hidden="true">→</span></button>
+          </dialog>
         </div>
 
         <button class="mobile-menu-backdrop" type="button" aria-label="Fechar menu" data-mobile-menu-backdrop hidden></button>
@@ -1341,7 +1351,7 @@
     <script src="./assets/products-data.js?v=20260905-ean-h610"></script>
     <script src="./assets/production-catalog.js?v=1"></script>
     <script src="./assets/home-mobile-data.js"></script>
-    <script src="./header.js?v=20261204-filters"></script>
+    <script src="./header.js?v=welcome1"></script>
     <script src="./product-page.js?v=2"></script>
   <script src="./category-explorer.js?v=7"></script>
 <script src="./product-card.js?v=2"></script>

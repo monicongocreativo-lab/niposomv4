@@ -90,3 +90,26 @@
 #npdemo.d .more-links{margin-top:10px;padding-top:10px;border-top:1px solid #d5dce3}
 #npdemo.d .more-links a{padding:10px;font-size:13px;font-weight:600;border-radius:5px}
 #home-news,#destaques{scroll-margin-top:calc(var(--navigation-height, 193px) + 10px)}
+.account-panel.is-open{z-index:550}
+.account-card .demo-hint{text-align:center;color:#50657a;font-size:13px;margin:0 0 16px}
+#welcome{margin:auto;box-sizing:border-box;width:min(420px,92vw);padding:36px 26px 28px;border:none;border-radius:14px;background:white;color:#0b254a;text-align:center;box-shadow:0 20px 70px #00132842;pointer-events:auto}
+#welcome::backdrop{background:rgba(1,10,24,.57);backdrop-filter:blur(4px)}
+#welcome h2{margin:16px 0 7px;font-size:clamp(22px,4vw,27px);line-height:1.2;overflow-wrap:anywhere}
+#welcome p{margin:0 0 26px;font-size:15px;color:#51657a}
+#welcome button{cursor:pointer;border:none}
+#welcome .welcome-close{position:absolute;top:10px;right:10px;width:36px;height:36px;background:transparent;color:#536578;font-size:25px;border-radius:50%}
+#welcome .welcome-close:hover{background:#edf3f7}
+#welcome .welcome-go{width:100%;min-height:44px;background:#005490;color:white;font-size:15px;font-weight:600;border-radius:6px}
+#welcome .welcome-go:hover{background:#0b254a}
+#welcome .welcome-go span{margin-left:8px}
+
+#npdemo.d #choices{
+ --panel-fill:linear-gradient(180deg,rgba(9,33,61,.98),rgba(4,13,27,.99)),var(--navy-900);
+ background:var(--panel-fill);border-color:#ffffff30;color:#fff
+}
+#npdemo.d .inside{background:var(--panel-fill)}
+#npdemo.d #choices :is(.inside section,.areas,.more-links,.line){border-color:#ffffff30}
+#npdemo.d #choices :is(section>a,.families a,.pick,.line button){color:#d5e5f6}
+#npdemo.d #choices .areas [aria-pressed=true]{background:#ffffff18;color:white;box-shadow:inset 3px 0 #e50015}
+#npdemo.d #choices :is(a:not(.feature),button):is(:hover,:focus-visible){background-color:#244468;color:white;text-decoration:none}
+#npdemo.d .pick img{border-radius:5px}
