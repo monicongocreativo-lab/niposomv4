@@ -12,7 +12,7 @@
  let active='',group=0;
  const toggle=(id,title,cls='')=>'<button class="'+cls+'" data-open="'+id+'" aria-controls="choices" aria-expanded="false">'+title+'</button>';
  const anchor=(url,title,cls='')=>'<a class="'+cls+'" href="'+url+'">'+title+'</a>';
- const builder=anchor('./index.html?page=builder','PC Gaming Builder <span>↗</span>','gaming');
+ const builder=anchor('./index.html?page=builder','PC Builder <span>↗</span>','gaming');
  const brands=anchor('./index.html?page=marcas','Marcas');
  const family=name=>window.familyCatalogUrl(name);
  function show(){
@@ -41,7 +41,7 @@
   nav.className=mode;
   const top=names.slice(0,mode==='a'?4:6).map((name,i)=>toggle(String(i),(mode==='b'?icons[i]:'')+name,'dept')).join('');
   let items;
-  if(mode==='d')items=top+toggle('more','Mais','dept')+brands+builder;
+  if(mode==='d')items=top+toggle('more','Mais','dept')+brands+anchor('./index.html?page=prebuilt','PCs Pré-configurados')+builder;
   nav.innerHTML='<div class="bar">'+items+'</div><div id="choices" hidden></div>';
   active='';group=0;show();
  }

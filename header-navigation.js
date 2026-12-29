@@ -25,8 +25,8 @@
  const labels=['Hardware','Computadores','Servidores','Periféricos','Redes','Electrónica'];
  items.slice(0,6).forEach((item,index)=>{const names=[...new Set([...item.querySelectorAll('.mega-grid h2')].map(h=>h.textContent.trim()))];dropdown(labels[index],names.map(name=>[name,familyCatalogUrl(name)]));});
  dropdown('Marcas',[['Todas as marcas','./index.html?page=marcas'],...['ASUS','MSI','Kingston','Intel','AMD','TP-Link'].map(name=>[name,'./index.html?catalog=all&brand='+encodeURIComponent(name)+(new URLSearchParams(location.search).get('client')==='1'?'&client=1':'')])]);
- row.append(makeLink('PC Gaming Builder','./index.html?page=builder'));
- document.querySelector("[data-mobile-category-menu]").append(makeLink("PC Gaming Builder","./index.html?page=builder"));
+ row.append(makeLink('PCs Pré-configurados','./index.html?page=prebuilt'),makeLink('PC Builder','./index.html?page=builder'));
+ document.querySelector("[data-mobile-category-menu]").append(makeLink('PCs Pré-configurados','./index.html?page=prebuilt'),makeLink("PC Builder","./index.html?page=builder"));
  dropdown('A Empresa',[...company.querySelectorAll('a')].map(a=>[a.textContent.trim(),a.href]));
  explorer.addEventListener('click',close);
  document.addEventListener('click',e=>{if(!nav.contains(e.target))close();});

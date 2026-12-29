@@ -23,7 +23,7 @@
   ].map(([title,description,slug,cover,account='mkt'],i) => ({id:'catalog-'+i,type:'Catálogos',title,description,format:'Publicação digital',cover:'https://www.niposom.pt/images/stories/catalogos/'+encodeURIComponent(cover),url:`https://view.publitas.com/${account}/${slug}/`,kind:'publication'}));
   // Add approved manuals or PDF files here with kind:'pdf' and their file URL.
   const resources = [...publications,
-    {type:'Manuais',title:'Guia do PC Gaming Builder',description:'Configuração e partilha',format:'Guia',cover:'./assets/business-gaming.webp',kind:'guide'},
+    {type:'Manuais',title:'Guia do PC Builder',description:'Configuração e partilha',format:'Guia',cover:'./assets/business-gaming.webp',kind:'guide'},
     {type:'Outros',title:'Ficha de configuração',description:'Modelo para planear um PC',format:'TXT',cover:'./assets/hero-components.webp',kind:'sheet'},
     {id:'image-h610',type:'Imagens',title:'ASUS PRIME H610M-R',description:'Imagem de produto · Motherboard',format:'JPG',cover:'./assets/product-40170.jpg',url:'./assets/product-40170.jpg',kind:'image'},
     {id:'image-asus',type:'Imagens',title:'ASUS',description:'Logótipo da marca',format:'JPG',cover:'./assets/brand-logos/asus.jpg',url:'./assets/brand-logos/asus.jpg',kind:'image'},
@@ -46,7 +46,7 @@
     if(item.kind==='guide'){
       content.innerHTML=`<article><h3>Escolha o perfil de jogo</h3><p>Comece pela resolução do monitor. Escolha Full HD, Quad HD ou Ultra HD para carregar uma configuração inicial.</p>
       <h3>Personalize os componentes</h3><p>Abra cada linha para ver as alternativas e a diferença de preço. Ao trocar de processador, confirme o socket da motherboard e o tipo de memória. Verifique a potência da fonte indicada para a gráfica.</p>
-      <h3>Guarde a seleção</h3><p>Resolva os avisos antes de descarregar a lista. Para continuar noutro dispositivo, copie a ligação. Os preços são ilustrativos.</p><a href="./index.html?page=builder">Abrir PC Gaming Builder →</a></article>`;
+      <h3>Guarde a seleção</h3><p>Resolva os avisos antes de descarregar a lista. Para continuar noutro dispositivo, copie a ligação. Os preços são ilustrativos.</p><a href="./index.html?page=builder">Abrir PC Builder →</a></article>`;
     }else if(item.kind==='sheet'){
       const text='Ficha de configuração · Niposom\n\nOrçamento:\nResolução:\nProcessador:\nMotherboard:\nPlaca gráfica:\nMemória:\nSSD:\nFonte:\nCaixa:\nRefrigeração:\nNotas:';
       content.innerHTML='<article><pre></pre><a download="Ficha-PC.txt">Descarregar ficha ↓</a></article>';
