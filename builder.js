@@ -18,11 +18,6 @@
     ['Caixa', [['Air Mesh · Preto',69],['Panorâmica · Preto',99],['Panorâmica · Branco',109]]],
     ['Refrigeração', [['Torre · 120 mm',35],['Torre dupla · 140 mm',59],['AIO · 240 mm',109]]]
   ];
-  const presets = [
-    ['Full HD','1080p',[0,0,0,0,0,0,0,0]],
-    ['Quad HD','1440p',[1,1,1,2,1,1,1,1]],
-    ['Ultra HD','4K',[2,2,2,3,2,2,2,2]]
-  ];
   const euro = n => n.toLocaleString('pt-PT',{style:'currency',currency:'EUR',maximumFractionDigits:0,minimumFractionDigits:0});
   let config = Array(8).fill(null);
   const saved = params.get("build") || "";
@@ -40,42 +35,9 @@
     'M22 12a10 10 0 1 1-20 0 10 10 0 1 1 20 0 M12 12Q4 5 12 4v8Q19 4 20 12h-8Q20 19 12 20v-8Q5 20 4 12z'
   ];
   const icon=i=>`<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${paths[i]}"/></svg>`;
-  const uses=['Gaming','Trabalho','Criação','Uso misto'];
-  const needs=[
-    ['Que tipo de jogos prefere?','Competitivos','Mundos abertos','Simuladores'],
-    ['Como trabalha?','Office e navegação','Multitarefa','Cálculo intensivo'],
-    ['Que conteúdos produz?','Fotografia','Vídeo','Modelação 3D'],
-    ['O que valoriza mais?','Preço','Equilíbrio','Desempenho']
-  ];
-  let answers=[],step=0,filter={},notice='',advanced=config.every(Number.isInteger);
+  let step=0,filter={};
   const title='<div class="build-banner"><div><h1>PC Builder</h1><p>Configure o seu computador, componente a componente.</p></div></div>';
   const btn=(key,value,label,on=false)=>`<button type="button" data-${key}="${value}" class="${on?'chosen':''}">${label}</button>`;
-  function wizard(){
-    advanced=false;
-    const questions=[['Para que vai usar o PC?',...uses]];
-    if(answers.length) questions.push(['Qual é o seu orçamento?','Até 900 €','900 – 1 500 €','1 500 – 2 500 €','Mais de 2 500 €'],['Preferência de processador?','Sem preferência','AMD','Intel'],needs[answers[0]],['Que estilo de caixa prefere?','Discreta','Panorâmica preta','Panorâmica branca']);
-    const pct=answers.length*20;
-    page.innerHTML=title+`<div class="guide"><span class="assist">✧ Assistente</span><h2>Encontre o PC ideal para si</h2><p>Responda a algumas perguntas para receber uma configuração personalizada.</p>
-    <div class="progress-label">${answers.length} de ${questions.length} respondidas <b>${pct}%</b></div><progress max="100" value="${pct}"></progress>
-    ${questions.map(([q,...opts],i)=>`<section class="question ${i===answers.length?'current':''}"><button data-edit="${i}" ${i>=answers.length?'disabled':''}><b>${i+1}</b>${q}<span>${opts[answers[i]]||''} ${i===answers.length?'⌃':'⌄'}</span></button>
-    ${i===answers.length?'<div class="answers">'+opts.map((o,j)=>btn('answer',j,(i?'':icon([2,4,0,6][j]))+'<span><strong>'+o+'</strong>'+(!i?'<small>'+['Jogos em Full HD, QHD ou 4K','Office, reuniões e multitarefa','Edição, streaming e 3D','Trabalho, lazer e jogos'][j]+'</small>':'')+'</span>')).join('')+'</div>':''}</section>`).join('')}
-    <button class="skip" data-advanced>Já sei o que quero · Modo avançado →</button></div>`;
-  }
-  function recommend(){
-    const [use,budget,cpu,task,box]=answers;
-    const tier=Math.min(2,budget);
-    config=[...presets[tier][2]];
-    config[6]=box;
-    if(cpu===2){config[0]=tier?4:3;config[1]=tier?4:3}
-    if(use===1||use===3&&task===0)config[2]=use===1&&task===0?3:0;
-    if(use===2||task===2)config[3]=tier?3:1;
-    if(!task&&use===0&&tier)config[2]=1;
-    if(budget===3&&use!==1&&task===2){config[2]=4;config[5]=3}
-    const cap=[900,1500,2500,Infinity][budget];
-    for(const [i,v] of [[4,0],[7,0],[3,tier?2:0],[2,tier===2?1:0],[2,3]])if(sum()>cap)config[i]=v;
-    notice='Configuração sugerida · '+uses[use]+(sum()>cap?' · Acima do orçamento':'');
-    step=0;editor();
-  }
   function conflict(c){
     const [cpu,board,gpu,ram,,psu]=c.map((j,i)=>groups[i][1][j]);
     return [cpu&&board&&cpu[2]!==board[2]?'O socket do processador e o da motherboard não coincidem.':'',
@@ -93,18 +55,18 @@
     page.querySelector('.build-results').innerHTML='<p>'+rows.length+' componentes disponíveis</p>'+rows.map(r=>btn('part',r.j,`${icon(step)}<span><strong>${r.name}</strong><small>${r.bad||[r.spec&&[2,5].includes(step)?r.spec+' W':r.spec,config[step]===r.j?'Selecionado':'Selecionar'].filter(Boolean).join(' · ')}</small></span><b>${euro(r.price)}</b>`,config[step]===r.j)).join('')+(!rows.length?'Sem resultados. Altere os filtros.':'');
   }
   function editor(){
-    advanced=true;
+
     const items=parts(),count=items.filter(Boolean).length,issues=conflict(config);
     const url=new URL(location.href);
     if(count===8)url.searchParams.set('build',config.join(''));else url.searchParams.delete('build');
     history.replaceState(null,'',url);
     const filters=(k,label,values)=>'<div class="filters">'+label+['',...values].map(v=>btn(k,v,v||'Todos',(filter[k]||'')===v)).join('')+'</div>';
     page.innerHTML=title+`<div class="build-layout"><div><div class="build-tabs">${groups.map(([name],i)=>btn('step',i,icon(i)+name+(items[i]?' ✓':''),step===i)).join('')}</div>
-    <div class="step-head"><button data-back aria-label="Voltar ao assistente">←</button><div><h2>${groups[step][0]}</h2>Passo ${step+1} de 8</div>${step?btn('step',step-1,'‹'):''}${step<7?btn('step',step+1,'›'):''}</div>
+    <div class="step-head"><div><h2>${groups[step][0]}</h2>Passo ${step+1} de 8</div>${step?btn('step',step-1,'‹'):''}${step<7?btn('step',step+1,'›'):''}</div>
     ${step===0?filters('brand','Marca',['Intel','AMD'])+filters('platform','Plataforma',['AM5','AM4','LGA1700']):''}
     <div class="build-search"><input type="search" aria-label="Pesquisar componente" placeholder="Pesquisar componente…"><select aria-label="Ordenar"><option value="">Compatibilidade</option><option value="asc">Preço crescente</option><option value="desc">Preço decrescente</option></select></div>
     <div class="build-results"></div></div>
-    <aside><h2>A sua configuração (${count})</h2><p>${notice||(!count?'Comece por escolher um processador.':'')}</p>
+    <aside><h2>A sua configuração (${count})</h2><p>${(!count?'Comece por escolher um processador.':'')}</p>
     ${items.map((r,i)=>r?btn('step',i,'<span>'+r[0]+'</span><b>'+euro(r[1])+'</b>'):'').join('')}
     <div class="build-total">Total estimado <b>${euro(sum())}</b></div>
     <p role="status">${issues.join(' ')||(count===8?'✓ Socket, memória e potência verificados.':'Selecione os oito componentes.')}</p>
@@ -121,18 +83,15 @@
   page.onclick=async e=>{
     const button=e.target.closest('button');if(!button)return;
     const d=button.dataset;
-    if('answer'in d){answers.push(+d.answer);if(answers.length<5)wizard();else recommend()}
-    else if('edit'in d){answers.length=+d.edit;wizard()}
-    else if('advanced'in d){editor()}
-    else if('back'in d||'reset'in d){answers=[];filter={};step=0;if('reset'in d){notice='';config.fill(null);const u=new URL(location);u.searchParams.delete('build');history.replaceState(null,'',u)}wizard()}
+    if('reset'in d){filter={};step=0;config.fill(null);editor()}
     else if('step'in d){step=+d.step;filter={};editor()}
-    else if('part'in d){config[step]=+d.part;notice='';const next=config.indexOf(null);if(next>=0)step=next;filter={};editor()}
+    else if('part'in d){config[step]=+d.part;const next=config.indexOf(null);if(next>=0)step=next;filter={};editor()}
     else if('brand'in d||'platform'in d){Object.assign(filter,d);editor();return}
     else if('copy'in d){try{await navigator.clipboard.writeText(location.href);page.querySelector('output').textContent='Ligação copiada.'}catch{page.querySelector('output').textContent=location.href}return}
     else if('save'in d){const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([['Niposom · PC Builder',...parts().map(([n,p],i)=>groups[i][0]+': '+n+' — '+euro(p)),'Total estimado: '+euro(sum()),'Preços ilustrativos',location.href].join('\n')],{type:'text/plain;charset=utf-8'}));a.download='Niposom-PC.txt';a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1000);return}
-    const target=page.querySelector('.current,.build-layout');
+    const target=page.querySelector('.build-layout');
     if(target)target.scrollIntoView({block:'start'});
   };
   document.querySelectorAll('form[role="search"]:not([data-products-search])').forEach(f=>f.addEventListener('submit',()=>{document.documentElement.classList.remove('builder-route');page.hidden=true}));
-  if(advanced)editor();else wizard();
+  editor();
 })();
